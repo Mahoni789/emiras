@@ -17,5 +17,5 @@
 {{ $origJS := resources.Get "js/metin-toggle.js" | minify | fingerprint }}
 <script src="{{ $origJS.Permalink }}" defer></script>
 
-{{- $style := resources.Get "css/custom.css" | minify | fingerprint -}}
+{{- $style := resources.Get "css/project.css" | minify | fingerprint -}}
 <link rel="stylesheet" href="{{ $style.RelPermalink }}" integrity="{{ $style.Data.Integrity }}" crossorigin="anonymous">
