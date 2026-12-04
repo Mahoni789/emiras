@@ -12,5 +12,5 @@ menus:
       icon: fa-solid fa-pen-nib
 
 cascade:
-   images: [/images/hikaye.png]
+   images: [/images/hikaye.svg]
 ---

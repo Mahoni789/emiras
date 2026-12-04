@@ -82,7 +82,7 @@ Behiye Hanım dirseklerini pencerenin pervazına dayamıştı. Gözleri zaman za
 
 “Neden?”
 
-Kadir Ağa cigarasını sol eline alıp, sağ yumruğunu sıkarak yaladı:`1`
+Kadir Ağa cigarasını sol eline alıp, sağ yumruğunu sıkarak yaladı:<kbd>1</kbd>
 
 “Ahan böyle, buradan sıhı, buradan yalayı. Ev kiralandı, gontarat imzalandı, aradan gunler geçti, nihayet ben işi tasımına getirip açtım. Adam olan buna garşı ne yapa? Çıkara parayı vire! Yoh babam, şeyle bir gafa salladı, peki dedi. Ne yapacah deyi merah edirim; imama usulen sormuş ki bekçiye ne verelim, diye. Gapı gapı ev ararken nezevektini gormeliydin! Bu zabah, erkenden gahveye uğrayıp beni çığırtmış. Yanına vardım. Evi sildirecez, suyun tenekesi gaça dimez mi? Bu yaşa geldim, yedi senedir bekçilik ederim, teneke pazarlıhı edene rastlamamıştım.”
 
@@ -156,7 +156,7 @@ Aşağıdan Şaziye’nin ciyak ciyak, “Anne, anne,” feryadıyla silkinerek 
 
 “Bekçiye söyledim; şimdi getiririm, dedi.”
 
-“Onun Kadir Ağa gibi boynu altında kalsın. Herif bekçi değil Babıali’ye katip olmalı imiş. İşi gücü, Abbas’ın kahvesine gidip ==dokuz keçili Kürt gibi kurulmak==. Çeşme kaç adımlık yer; iki teneke su getirmeye üşeniyor. Ama çatal tebeşirle [تباشيرله] çift yazmasını biliyor.”
+“Onun Kadir Ağa gibi boynu altında kalsın. Herif bekçi değil Babıali’ye katip olmalı imiş. İşi gücü, Abbas’ın kahvesine gidip `dokuz keçili Kürt gibi kurulmak`. Çeşme kaç adımlık yer; iki teneke su getirmeye üşeniyor. Ama çatal tebeşirle [تباشيرله] çift yazmasını biliyor.”
 
 “Hacı Kâmil Efendi’nin kiracısı evi sildiriyormuş, oraya su taşıyor.”
 
@@ -166,11 +166,11 @@ Aşağıdan Şaziye’nin ciyak ciyak, “Anne, anne,” feryadıyla silkinerek 
 
 “Bekçinin dilinden doğru bir şey anlamak kabil olmadı ki. Pencerede oturdum, sokaktan geçen birine sesleneyim de Kadir Ağa’yı bulsun dedim. Manav Kasım Ağa’dan başka kimsecikler geçmedi. O hırsız herif gider de bekçiyi bulur mu?
 
-“==Kasım’ı hıdrelleze bırak==.”
+“`Kasım’ı hıdrelleze bırak`.”
 
 “Peki, ne yapalım?”
 
-Şaziye ellerini eteğine silerek merdivenlerden çıkıyordu:`2`
+Şaziye ellerini eteğine silerek merdivenlerden çıkıyordu:<kbd>2</kbd>
 
 “Haydi, sen başını ört de yer bak. İkindiler okundu. Çamaşırları asmaya vakit kalmayacak. Vallahi hepsi dalgalı dalgalı olur. O kadar emeklerime yazık.”
 
@@ -259,9 +259,9 @@ Müzehher, tekrar küçük bir tetkikten sonra sarmaşığın dallarını açara
 
 “Babamın ağzından lakırdı kerpetenle alınır, bilirsin ya. Bir akşam eve geldi, ‘Hacı yine vurgunu vurdu, evini kiraya veriyor,’ dedi.”
 
-“Onu biliyorum.”`3`
+“Onu biliyorum.”<kbd>3</kbd>
 
-“Biliyorsun ama hepsi o kadar. Annemle ben sorduk, kime veriyormuş diye, cevap yok. O gün bugün odada, sofrada, lakırdı arasında bir usturupuna getirip ağız aradım. Adam değil taş sanki. Dün mümeyyiz Rıdvan Bey’den alacağını istemiş; bu sabah kendisi uğradı, hesabını gördü. Babam pek kinli idi. Sokağa karşı odadaki sedire kuruldu, anneme, yahu bana bir kahve, dedi. Ondan sonracığıma efendim, kahvesini içerken başladı anneme anlatmaya. Kapı aralıktı, ben sofada kulak kabartıyordum. Hacı’nın kiracısı, kişizade imiş. Babası vaktiyle valiliklerde dolaşmış. Oğluna bıraktığı malın sayısı yokmuş; o hanlar, o apartumanlar! Sade beş bin sarı altın bırakmış. Oğlu da ==paranın gümüş olduğunu bilenler==denmiş. Öyle har vurup harman savurmamış ama her şeyin iyisini, temizini istermiş. Frenk memleketlerinde çok oturmuş. İstanbul’da ömrü günü hep Şişlilerde, Beyoğlularında geçmiş. Tuhafçı [Tuhafiyeci] Setrak yok mu, işte o eskiden Beyoğlu’nda Bonmarşe’de [metinde بونبارشاده] tezgahtarlık ederken tanıyormuş. Babam da ondan duymuş. Setrak söyleye söyleye bitiremiyormuş…”
+“Biliyorsun ama hepsi o kadar. Annemle ben sorduk, kime veriyormuş diye, cevap yok. O gün bugün odada, sofrada, lakırdı arasında bir usturupuna getirip ağız aradım. Adam değil taş sanki. Dün mümeyyiz Rıdvan Bey’den alacağını istemiş; bu sabah kendisi uğradı, hesabını gördü. Babam pek kinli idi. Sokağa karşı odadaki sedire kuruldu, anneme, yahu bana bir kahve, dedi. Ondan sonracığıma efendim, kahvesini içerken başladı anneme anlatmaya. Kapı aralıktı, ben sofada kulak kabartıyordum. Hacı’nın kiracısı, kişizade imiş. Babası vaktiyle valiliklerde dolaşmış. Oğluna bıraktığı malın sayısı yokmuş; o hanlar, o apartumanlar! Sade beş bin sarı altın bırakmış. Oğlu da `paranın gümüş olduğunu bilenler`denmiş. Öyle har vurup harman savurmamış ama her şeyin iyisini, temizini istermiş. Frenk memleketlerinde çok oturmuş. İstanbul’da ömrü günü hep Şişlilerde, Beyoğlularında geçmiş. Tuhafçı [Tuhafiyeci] Setrak yok mu, işte o eskiden Beyoğlu’nda Bonmarşe’de [metinde بونبارشاده] tezgahtarlık ederken tanıyormuş. Babam da ondan duymuş. Setrak söyleye söyleye bitiremiyormuş…”
 
 “Evli değil mi?”
 
@@ -295,7 +295,7 @@ Fakat Müzehher {{< orig ot="câlï" tr="yapmacık">}} bir serzenişle geriledi.
 
 “Daniş Bey buna ne demiş?”
 
-“O, ==bir kere al abdestini, ver pabucumu== demiş! Daha ne desin? Babam bunları anlatırken birdenbire, ‘Yahu, gel pencereden bak; işte Daniş Bey geçiyor,’ dedi.”
+“O, `bir kere al abdestini, ver pabucumu` demiş! Daha ne desin? Babam bunları anlatırken birdenbire, ‘Yahu, gel pencereden bak; işte Daniş Bey geçiyor,’ dedi.”
 
 Şaziye yerinden fırlamıştı:
 
@@ -338,7 +338,7 @@ Müzehher, sağ elinin parmaklarını toplayıp dudaklarına yaklaştırdı, pek
 
 “Boyu ortadan uzunu; kesik bıyıklar; küçücük, kadın eli gibi bembeyaz eller… Şıklığı da başka: Terzi camekanlarında örneklik resimler görürüz, tıpkı o resimlerdeki gibi vücuda yapışık, ütülü bir esvap. Ne olur Rabbim, bir yerinde bir kırışık, bir buruşuk olsa… Boyun bağında nohut kadar bir inci. Şakaklarında, belli vakitsiz ağarmış birkaç tel. Kime benziyor, biliyor musun? Hani geçen cuma sen, ben, annen, Zekiye, hep beraber sinemaya gitmiştik…”
 
-“Evet, evet…”`4`
+“Evet, evet…”<kbd>4</kbd>
 
 “Orada güzel bir oyuncu seyretmiştik; sonunda kendini denize atan karının kocası; aklına geldi mi? İşte onu gör, onu görme…”
 
@@ -374,7 +374,7 @@ Fakat güzel (!) diye günlerce kaşı gözü, boyu posu methedile edile bitiril
 
 Daniş, bu {{< orig ot="mukaddimenin" tr="girişin">}} {{< orig ot="mabadını" tr="devamını">}} dinlemenin beyhude olduğunu zamanla anlamıştı. Annesinin ısrarlarından, konağın dedikodu cenderesinden, kendi tabirince “{{< orig ot="tahlis-i girîban" tr="yakayı kurtarmak">}}” için mevkiine, maaşına bakmadı, bir memuriyet alarak Avrupa’ya gitti. İki sene müsterih, asude yaşadı. Zahiren çok rahat, müreffeh zannolunan hayatının {{< orig ot="müziçliğini" tr="sıkıcılığını">}}, yeknesaklığını ancak o vakit hissedebilmişti. İstanbul’da iken ortasında yaşadığı dekor fazla şikayet etmesine de man oluyordu. Ara sıra küçük infialler, serzenişler tarzında, “Bilmezsiniz, çektiklerimi bilemezsiniz!” diyecek olsa, arkadaşları derdini dinlemek şöyle dursun, hemen hepsi, aynı tonda hiddet ve hasetle bağırırlardı:
 
-“Yavrum, sen talihin [طالع] değil, talih senin kölen. Koskoca bir konağın, atın araban var. Allah gecinden versin, annene bir hal olursa artık tövbe yoksulluğa… {{< orig ot="İrat" tr="Gelir">}}, {{< orig ot="akar" tr="kira">}}, neyin eksik? Dadılar, bacılar, lalalar, hepsi karşında el pençe divan duruyorlar. Bir giydiğini bir daa giymiyorsun. Ya bizler gibi ev ailen olsa ne yapacaksın? ==Yiyen değil, doğrayan bilir evimi, dev!== demişler; akşamları kapının ipini çektin mi, köroğlu, yüzüne değil, ellerine bakar: Efendi, ne getirdin? Eğer çocuğun da varsa hayye ale’s-salâh… Senin bir günlük masrafınla biz altı nüfus aile geçindiriyoruz. Hoş, buna geçinmek değil, sürünmek derler ya… Ne düşünüyorsun, ne düşünmeye mecbursun. ==Babalı fırın [فرون] has çıkarır==. Sırtını {{< orig ot="kavî" tr="sağlam">}} yere dayamışın, gel keyfim gel! Haydi, şikayet etme. Seninkisine buldukça bunamak derler. Bir ye de bin şükret; Allah’ın gücüne gider…”
+“Yavrum, sen talihin [طالع] değil, talih senin kölen. Koskoca bir konağın, atın araban var. Allah gecinden versin, annene bir hal olursa artık tövbe yoksulluğa… {{< orig ot="İrat" tr="Gelir">}}, {{< orig ot="akar" tr="kira">}}, neyin eksik? Dadılar, bacılar, lalalar, hepsi karşında el pençe divan duruyorlar. Bir giydiğini bir daa giymiyorsun. Ya bizler gibi ev ailen olsa ne yapacaksın? `Yiyen değil, doğrayan bilir evimi, dev!` demişler; akşamları kapının ipini çektin mi, köroğlu, yüzüne değil, ellerine bakar: Efendi, ne getirdin? Eğer çocuğun da varsa hayye ale’s-salâh… Senin bir günlük masrafınla biz altı nüfus aile geçindiriyoruz. Hoş, buna geçinmek değil, sürünmek derler ya… Ne düşünüyorsun, ne düşünmeye mecbursun. `Babalı fırın [فرون] has çıkarır`. Sırtını {{< orig ot="kavî" tr="sağlam">}} yere dayamışın, gel keyfim gel! Haydi, şikayet etme. Seninkisine buldukça bunamak derler. Bir ye de bin şükret; Allah’ın gücüne gider…”
 
 Hele memuriyete girdiğini duyanlar büsbütün isyan etmişlerdi:
 
@@ -384,7 +384,7 @@ Daniş Nüzhet, suret-i halden anlar görünen dostlardan, en samimi arkadaşlar
 
 Talihin garip bir {{< orig ot="istihzası" tr="alayı">}} gibi birbirine zıt iki kutbun “{{< orig ot="nokta-i iltisakı" tr="birleşme noktası">}}” olmuştu. Küçük dayısı Nafi Bey olmasa evindeki hayata alışacak, belki de rahat yaşamak imkanını bulacaktı. Lakin dayısı, Paris’te tahsil etmiş, zamanına göre “{{< orig ot="efkar-ı ahrarane sahibi" tr="özgür düşünceli">}}” bir adamdı.
 
-Nafi Bey, bekardı. Kışı Nice’de, Mısır’da geçirir; yazları Dovil, Ostand, gözü nereyi keserse, gönlü hangi rüzgâra uyarsa oraya gider, bazen yolu düşerse İstanbul’a da uğrardı.`5`
+Nafi Bey, bekardı. Kışı Nice’de, Mısır’da geçirir; yazları Dovil, Ostand, gözü nereyi keserse, gönlü hangi rüzgâra uyarsa oraya gider, bazen yolu düşerse İstanbul’a da uğrardı.<kbd>5</kbd>
 
 > [!NOTE]
 > - **Dovil:** Fransa’nın Normandiya bölgesindeki sahil kasabası Deauville.
@@ -415,7 +415,7 @@ Daniş Nüzhet yanılıp da cevap verecek olsa çığlık çığlık ağlamalar,
 
 Fakat Daniş Nüzhet halayıklara emretmeye d korkardı:
 
-“Öyle ya, eskiye itibar olsaydı, bit pazarına nur yağardı… Genç kızlar dururken sana, bana mı bakacak? Küçük Bey eş istemiyor, oynaş arıyor! Ah, Rabbim, oynaşını da sevsinler! Emine kızın acaba neresi hoşuna gitmiş? Daha dur bakalım, bitini temizleyeli hafta olmadı… Erkek değiller mi ya, dokuzunu doldurmadan azarlar… ==Eski kalfa isek, üç otuzunda, mum hala olmadık ya==… Bugün biraz rastık, biraz allık sürsem ben de ahım şahım olurum. Geçen gün Kalpakçılar başında, iki civan peşime düştü de dönüp bakmadım bile. Rahmetli paşa az mı diller döktü idi? Hanımı severim; onun fenalığını istemem, yoksa… Bugün neyim var sanki? Şöyle bir sokağa çıksam, kaş göz oynatsam ne kısmetler bulurum. ==Kör satıcının, kör alıcısı vardır==. Küçük Bey’in gidişi, gidiş değil. Hanımın kulağını bükmeli. Hem Emine kıza da söyleyeyim, dar entari giyip göğsünü çıkarmasın, sokaklarda da öyle salım salım kırıtmasın…”
+“Öyle ya, eskiye itibar olsaydı, bit pazarına nur yağardı… Genç kızlar dururken sana, bana mı bakacak? Küçük Bey eş istemiyor, oynaş arıyor! Ah, Rabbim, oynaşını da sevsinler! Emine kızın acaba neresi hoşuna gitmiş? Daha dur bakalım, bitini temizleyeli hafta olmadı… Erkek değiller mi ya, dokuzunu doldurmadan azarlar… `Eski kalfa isek, üç otuzunda, mum hala olmadık ya`… Bugün biraz rastık, biraz allık sürsem ben de ahım şahım olurum. Geçen gün Kalpakçılar başında, iki civan peşime düştü de dönüp bakmadım bile. Rahmetli paşa az mı diller döktü idi? Hanımı severim; onun fenalığını istemem, yoksa… Bugün neyim var sanki? Şöyle bir sokağa çıksam, kaş göz oynatsam ne kısmetler bulurum. `Kör satıcının, kör alıcısı vardır`. Küçük Bey’in gidişi, gidiş değil. Hanımın kulağını bükmeli. Hem Emine kıza da söyleyeyim, dar entari giyip göğsünü çıkarmasın, sokaklarda da öyle salım salım kırıtmasın…”
 
 Daniş Nüzhet, hiç kabahatleri olmadığı halde genç ahretliklerin azar işitmelerine de kızıyordu.
 
@@ -425,7 +425,7 @@ Daniş Nüzhet, büyüyüp evin beyi olacağını hayal ederken çocukluğundaki
 
 “Daniş, bugün sokağa çıkma, yavrum! Süt teyzen gelecek. Ne vakitten beri seni görmek istiyordu. Ebe Pembe [پنبه] Hanım da Berat Kandilinde gelmediydi. Süt teyzen onu da alır gelir. Sana emeği geçti, elini öp… Beraberce otururuz, olmaz mı Danişciğim?”
 
-Fakat annesinin takvimi, senede üç yüz altmış beş güne bile sığmayan sene-i devriyeler, ziyaretlerle dolup taşmıştı. Çocukluğundan beri evde misafir eksik olduğunu bilmiyordu. Hemen her gün gibi ya ana tarafı yahut baba tarafı akrabalar, aileye {{< orig ot="vech-i intisapları" tr="dahil olma sebebi">}} malum olmayan`6` halalar, teyzeler, bey amcalar [عموجه لر], bey dayılar, süt birader ve hemşireler mevsimi şaşırmış turna katarları gibi kış, yaz konakta şayan-ı hayret bir intizamla konaklıyorlardı. Ekserisinin misafirliği en kısa bir hafta süren bu misafirlerden başka bir de konağın gediklileri vardı ve hepsinin de ne münasebetle postu serdikleri, ne vazife gördükleri, hariçte evleri olup olmadığı meçhuldü.
+Fakat annesinin takvimi, senede üç yüz altmış beş güne bile sığmayan sene-i devriyeler, ziyaretlerle dolup taşmıştı. Çocukluğundan beri evde misafir eksik olduğunu bilmiyordu. Hemen her gün gibi ya ana tarafı yahut baba tarafı akrabalar, aileye {{< orig ot="vech-i intisapları" tr="dahil olma sebebi">}} malum olmayan<kbd>6</kbd> halalar, teyzeler, bey amcalar [عموجه لر], bey dayılar, süt birader ve hemşireler mevsimi şaşırmış turna katarları gibi kış, yaz konakta şayan-ı hayret bir intizamla konaklıyorlardı. Ekserisinin misafirliği en kısa bir hafta süren bu misafirlerden başka bir de konağın gediklileri vardı ve hepsinin de ne münasebetle postu serdikleri, ne vazife gördükleri, hariçte evleri olup olmadığı meçhuldü.
 
 Bir gün Daniş Nüzhet, çocukluğuna uyarak, annesine sormuştu:
 
@@ -435,7 +435,7 @@ Bir gün Daniş Nüzhet, çocukluğuna uyarak, annesine sormuştu:
 
 “Nasıl misafir anne? Evlerine gittikleri yok ki…”
 
-“Emeklerime yazık… Er dayıya çeker demezler mi? O Nafi kâfirinde şeytan tüyü mü var? Ne de çabuk ==huyuyla huylandın==? Haremdekilerin hepsi bana can yoldaşı oluyorlar; gitmesinler diye yalvaran benim… Hafize Monla, birkaç kere senin sarılığını kesmişti... Ümmetî Hanım; bana halayık buluyor... Eda Teyze olmasa kış geceleri *Tûtî-nâme* kim okur? Cemalfer Hanım, benim ahret kardeşim... Sonra, başka kimler var? Üsküdarlı Küçük Hanım... Hüsna Hanım... Deli Ayşe... Topal Sıdıka... Hep {{< orig ot="nekre" tr="eğlendirici">}} kadınlar...”
+“Emeklerime yazık… Er dayıya çeker demezler mi? O Nafi kâfirinde şeytan tüyü mü var? Ne de çabuk `huyuyla huylandın`? Haremdekilerin hepsi bana can yoldaşı oluyorlar; gitmesinler diye yalvaran benim… Hafize Monla, birkaç kere senin sarılığını kesmişti... Ümmetî Hanım; bana halayık buluyor... Eda Teyze olmasa kış geceleri *Tûtî-nâme* kim okur? Cemalfer Hanım, benim ahret kardeşim... Sonra, başka kimler var? Üsküdarlı Küçük Hanım... Hüsna Hanım... Deli Ayşe... Topal Sıdıka... Hep {{< orig ot="nekre" tr="eğlendirici">}} kadınlar...”
 
 > [!NOTE] Monla (منلا)
 > **Molla** kelimesinin eski metinlerde geçen bir şekli.
@@ -471,7 +471,7 @@ Haremde; kurşun döken, sarılık kesen, nefes eden, *Tûtî-nâme* okuyan maha
 > Ar. (ﺗﻬﻠﻴﻞ) Kelime-i tevhidi, “Lâ ilâhe illallah” sözünü söyleme.
 
 
-Daniş Nüzhet; tabiatında yokken yalana da alışıyordu. Sinir, baş ağrıları, mide sancıları icat etmeyi düşündü. Fakat bu tedbir, çok feci bir netice verdi: ==Yedi dükkân süprüntüsü==, çörek otu tütsüleri; pehlivan, hardal yakıları; hatmi, papatya, ıhlamur, nane, limon kabuğu {{< orig ot="menkuları" tr="haşlamaları">}}; filiskin suyu, üzerine yuvarlak, kara kara mühürler basılmış cigara kâğıtlarından mamul haplardan sinameki, kara halile, zencefil, öldür kahır, pelin, mercanköşk, Hindistan cevizi, şeftali çekirdeğine kadar nebati ve kimyevi ne kadar klasik {{< orig ot="müstahzarat" tr="ilaç">}} varsa, cümlesi “{{< orig ot="te’sir-i şifa-bahşâları" tr="şifa veren etkileri">}}” yeminler, andlarla temin edilerek tecrübe ettirildi.
+Daniş Nüzhet; tabiatında yokken yalana da alışıyordu. Sinir, baş ağrıları, mide sancıları icat etmeyi düşündü. Fakat bu tedbir, çok feci bir netice verdi: `Yedi dükkân süprüntüsü`, çörek otu tütsüleri; pehlivan, hardal yakıları; hatmi, papatya, ıhlamur, nane, limon kabuğu {{< orig ot="menkuları" tr="haşlamaları">}}; filiskin suyu, üzerine yuvarlak, kara kara mühürler basılmış cigara kâğıtlarından mamul haplardan sinameki, kara halile, zencefil, öldür kahır, pelin, mercanköşk, Hindistan cevizi, şeftali çekirdeğine kadar nebati ve kimyevi ne kadar klasik {{< orig ot="müstahzarat" tr="ilaç">}} varsa, cümlesi “{{< orig ot="te’sir-i şifa-bahşâları" tr="şifa veren etkileri">}}” yeminler, andlarla temin edilerek tecrübe ettirildi.
 
 > [!NOTE] Yedi dükkân süprüntüsü
 > Nazara karşı attarlarda bu isimle satılan çerçöp.
@@ -485,7 +485,7 @@ Daniş Nüzhet, artık cidden hasta da olsa, itiraza cesaret edemiyordu. Son bul
 
 “Neden?”
 
-“Dün ortalık süpürüyorduk. Sen her defasında tembih [تنبيه] edersin ya, kâğıtlar karışmasın diye. Eda Teyze’yi çağırdım. A! Neme lazım, okumuş kadındır,`7` o bakar, anlar, yerli yerince koyar. Şerife’yi Eda Teyze ile bıraktım, Emine’ye sofayı sildiriyordum. Birden bir çığlık koptu. Eda Teyze; iki eliyle şakaklarını tutmuş sallanıyor! ‘Ne var?’ dedim. İşte bu kitabı gösterdi... ‘Abkem, kitapta neler yok! Fena fena resimler...’ Hanımefendi de gördü. Eda Teyze, tırnak makasıyla resimleri teker teker çıkardı. Anneciğinin halini görmeliydin; bir düşüp bayılmadığı kaldı! Melisa içirdik, Hafize Monla yün yaktı, koklattı... Sana yakışır mı beyciğim? Küçükken Baba Cafer’de tespihten geçtin... Kırk bir Yasin okunmuş üzümler yedin... İğrip Hafız, Yalnız Hoca, İğne Hoca, hep ayrı ayrı nefes ettilerdi... Pazar tekkesine [tekye تكيه] bağlısın... Kurbanın Sefil Efendi’ye gider... Kelamullah okudun, öyle haçlı, putlu resimlerin odanda ne işi var? Melaikeler yanına uğramaz!”
+“Dün ortalık süpürüyorduk. Sen her defasında tembih [تنبيه] edersin ya, kâğıtlar karışmasın diye. Eda Teyze’yi çağırdım. A! Neme lazım, okumuş kadındır,<kbd>7</kbd> o bakar, anlar, yerli yerince koyar. Şerife’yi Eda Teyze ile bıraktım, Emine’ye sofayı sildiriyordum. Birden bir çığlık koptu. Eda Teyze; iki eliyle şakaklarını tutmuş sallanıyor! ‘Ne var?’ dedim. İşte bu kitabı gösterdi... ‘Abkem, kitapta neler yok! Fena fena resimler...’ Hanımefendi de gördü. Eda Teyze, tırnak makasıyla resimleri teker teker çıkardı. Anneciğinin halini görmeliydin; bir düşüp bayılmadığı kaldı! Melisa içirdik, Hafize Monla yün yaktı, koklattı... Sana yakışır mı beyciğim? Küçükken Baba Cafer’de tespihten geçtin... Kırk bir Yasin okunmuş üzümler yedin... İğrip Hafız, Yalnız Hoca, İğne Hoca, hep ayrı ayrı nefes ettilerdi... Pazar tekkesine [tekye تكيه] bağlısın... Kurbanın Sefil Efendi’ye gider... Kelamullah okudun, öyle haçlı, putlu resimlerin odanda ne işi var? Melaikeler yanına uğramaz!”
 
 Bundan sonra hiçbir çare düşünmedi, hiçbir şeye teşebbüs etmedi. Kendi kendine de merak ediyordu; acaba bu cereyan onu nerelere kadar sürükleyebilirdi!
 
@@ -523,7 +523,7 @@ Fakat annesi mektuplarıyla onu rahat bırakmıyordu. Eda Teyze’nin hiçbir im
 
 Annesinin vefat haberini aldığı zaman, tahmininden çok fazla müteessir olmuştu. Annesinin eski devirlere, eski zihniyete körü körüne saplanmış kalmış olmasından başka bir kusuru yoktu; Daniş Nüzhet’i de sevmez değildi. Eda Teyze; “{{< orig ot="sekerat-ı mevtten" tr="ölüm anından">}}, {{< orig ot="gasile" tr="yıkamaya">}}” kadar annesinin son dakikalarını hemen hemen aynen, bütün tafsilatıyla yazmıştı. Daniş Nüzhet; bir çocuk gibi saatlerce ağladı.
 
-İstanbul’a döner dönmez, ilk işi konağın tasfiyesi olacaktı; yollarda hep bunu düşünüyor, nereden ve nasıl başlamak lazım geleceğine karar veremiyordu. Lakin konağın kapısından girince hayretle durdu. Koca ev, suyu çekilmiş`8` değirmene dönmüştü. Eskiden eve girerken selamlık ve harem taraflarından muhtelif makam ve ahenkte sesler yükselirdi. Derinden derine akseden, “Şol cennetin ırmakları, akar Allah deyu, deyu!” gibi dilenci duaları, Sultan Mahmut zamanı modası şarkılar, “Kâtibime kolalı da gömlek ne güzel yaraşır,” havasını çalan oturtma saatlerin terennümleri, kalfasından dayak yiyen halayıkların acı acı feryatları, bayram salıya mı çarşambaya mı gibi bir bahise tutuşarak neticeyi beklemeye lüzum görmeyip peşinen kavgaya [غوغا] tutuşan ayvazla seyisin küfürleri, neler neler duyulmazdı.
+İstanbul’a döner dönmez, ilk işi konağın tasfiyesi olacaktı; yollarda hep bunu düşünüyor, nereden ve nasıl başlamak lazım geleceğine karar veremiyordu. Lakin konağın kapısından girince hayretle durdu. Koca ev, suyu çekilmiş<kbd>8</kbd> değirmene dönmüştü. Eskiden eve girerken selamlık ve harem taraflarından muhtelif makam ve ahenkte sesler yükselirdi. Derinden derine akseden, “Şol cennetin ırmakları, akar Allah deyu, deyu!” gibi dilenci duaları, Sultan Mahmut zamanı modası şarkılar, “Kâtibime kolalı da gömlek ne güzel yaraşır,” havasını çalan oturtma saatlerin terennümleri, kalfasından dayak yiyen halayıkların acı acı feryatları, bayram salıya mı çarşambaya mı gibi bir bahise tutuşarak neticeyi beklemeye lüzum görmeyip peşinen kavgaya [غوغا] tutuşan ayvazla seyisin küfürleri, neler neler duyulmazdı.
 
 > [!NOTE] Oturtma saati
 > Masa, konsol veya kaide üzerine yerleştirilerek kullanılan, özellikle 18. yüzyılda Osmanlı sarayı ve çevresi için yaygın olarak üretilen gösterişli mekanik saatler.
@@ -567,7 +567,7 @@ Hastalanmaktan şimdi daha çok korkuyordu. Aşağı katta, yan salonda sabahın
 
 “Ne kadar mükemmel medeni terbiye görmüşsünüz, beyefendi! Valide hanımefendinin konaklarında küçük beyliğe pek fena alışmışsınız! Cemiyet içinde yaşamak kolay değildir. Etikete riayet etmeyeceksiniz de ne diye evinize misafir davet ediyorsunuz? Herkesi {{< orig ot="muhakkire" tr="aşağılamaya">}} ne hakkınız var? Böyle odanıza kapanıp üzülmenize ne lüzum var; haydi salona gidiniz de birer birer kollarından tutup atıveriniz! Beni mahcubiyetten öldürmek mi istiyorsun?”
 
-İki lakırdıyı doğru anlamayan Rum, Ermeni hizmetçiler, eski kalfalara gani gani rahmet okutuyorlardı.`9`
+İki lakırdıyı doğru anlamayan Rum, Ermeni hizmetçiler, eski kalfalara gani gani rahmet okutuyorlardı.<kbd>9</kbd>
 
 Konakta sabahleyin herkes tamamıyla uyanmadan tahta silinmez ve şayet mecburen ortalık süpürülecek olursa, ses çıkarmamaya çalışılır ve sofalarda ayaklarının ucuna basarak yürünürdü. Sabih Bey’in; kim bilir ne düşünerek, meçhul müstahdemin idarehanesinden "C’est un vrai bijou!.. Vous savez? Quelle excellente fille!" [*Gerçek bir mücevher!.. Biliyor musunuz? Ne mükemmel bir kız!*] sözleriyle bulup kuyulandırdığı saygısız, küstah kızlar; öğleye doğru lütfen yataklarından kalkıyorlar, gece yarıları kapıları vurarak odalarda, sofalarda bağıra bağıra şarkı söyleyip dolaşıyorlar, arsız arsız, gürültülü kahkaha atıyorlardı.
 
@@ -602,14 +602,14 @@ Kâğıdı açıp okurken dizlerinde sancılar hissetti, bir koltuğa çöktü; 
 
 Hayatının iki kutbu arasında çok meşakkatli bir seyahatten sonra ümitsiz, arzusuz, yapayalnız kalmıştı. Ne eski konağının taraflarında oturmak, ne de iki sene çile doldurduğu Beyoğlu kibar âlemlerine yeniden dalmak istemiyordu. Gürültüden, dedikodudan bıkmış, hayattan tiksinme gelmişti.
 
-Otelde yaşamak, onun harcı değildi. Evlenmeyi bir daha tecrübe etmekten de korkuyordu. Günlerce düşündü: Bu hayat böyle devam edemezdi... Kendine, yalnız kendisi için, sakin bir yuva kurmalıydı. İstanbul’da öyle semtler vardı ki fakirliklerine, sefaletlerine rağmen her türlü dedikodudan, alayişten uzak, ter temiz ömür süren insanlarla koynunu açmıştı... Oralarda bir ev tutar, ara sıra da “==papaz [پاپاس] uçurur==”du...
+Otelde yaşamak, onun harcı değildi. Evlenmeyi bir daha tecrübe etmekten de korkuyordu. Günlerce düşündü: Bu hayat böyle devam edemezdi... Kendine, yalnız kendisi için, sakin bir yuva kurmalıydı. İstanbul’da öyle semtler vardı ki fakirliklerine, sefaletlerine rağmen her türlü dedikodudan, alayişten uzak, ter temiz ömür süren insanlarla koynunu açmıştı... Oralarda bir ev tutar, ara sıra da “`papaz [پاپاس] uçurur`”du...
 
 > [!NOTE] Papaz uçurmak (*argo*)
 > **İçki alemi yapmak.** Arkadaş gruplarının, eski dostların veya asker arkadaşlarının bir araya gelerek içkili eğlence yapması ya da gece hayatına dalması durumlarında kullanılır.
 
 Bu neticeyi bulduğu zaman, sevincinden sıçradı. Artık hiç üşümedi, aradı, arkadaşlarının yardımıyla tam istediği gibi bir yerde küçük, üç odalı bir ev buldu.
 
-Ev sahibi Hacı Kâmil Efendi; orta boylu, kesik, kır bıyıklı, çökük yüzlü kâmil bir insana benziyordu fakat sözleri, tavırları, çehresinin ifadesi, giyinişi; onun ne kadar ince eler sıkı dokur bir adam olduğunu da gösteriyordu.`10` Küçücük tahta evine, taşına, toprağına tarihi kıymetler izafe edilen şatolardan fazla ehemmiyet veriyordu. Kontratoyu imzalayacakları zaman, sıkı sıkı tenbihlerde, ihtarlarda bulunmayı da unutmamıştı:
+Ev sahibi Hacı Kâmil Efendi; orta boylu, kesik, kır bıyıklı, çökük yüzlü kâmil bir insana benziyordu fakat sözleri, tavırları, çehresinin ifadesi, giyinişi; onun ne kadar ince eler sıkı dokur bir adam olduğunu da gösteriyordu.<kbd>10</kbd> Küçücük tahta evine, taşına, toprağına tarihi kıymetler izafe edilen şatolardan fazla ehemmiyet veriyordu. Kontratoyu imzalayacakları zaman, sıkı sıkı tenbihlerde, ihtarlarda bulunmayı da unutmamıştı:
 
 “Ev, yalnız bendenizin değil; yetimlerin de hissesi var... Mukavelenamedeki {{< orig ot="şerait-i hususiyeyi" tr="özel şartları">}} bilhassa kaydettim... Bedel-i icarın {{< orig ot="mah-be-mah" tr="aydan aya">}} peşinen {{< orig ot="tediye olunmasında" tr="ödenmesinde">}} ısrar edişim de o fikirledir... {{< orig ot="Rüsum-ı belediye" tr="Belediye vergileri">}}, zat-ı âlilerine ait olacaktır.. Hîn-i tahliyede görülecek tahribatın tamirini {{< orig ot="müstecir deruhde edecektir" tr="kiracı yüklenecektir">}}, taraf-ı âlilerinden yapılacak tesisat {{< orig ot="alâ-hâlihi" tr="olduğu gibil">}} terk edilecektir...
 
@@ -621,9 +621,9 @@ Kâmil Efendi ne dedi, ne teklif etti ise Daniş Nüzhet, bila-itiraz kabul etmi
 
 “Ha babam, hay... Ha babam, hay! Tekirdağı’nın gülleri bunlar... Elimi mi kestim? Elimi mi kestim? Kan akıyor, kan akıyor. Ha babam, hay! Tekirdağ’da Bekir Ağa’nın... Hay gidi kurabiyeler, hay...”
 
-İnce padavra tahtalarıyla küçük bir yangın arsasına üstün körü yapılmış karpuz sergisinin önünde; omuzundan ilikli, ==yardan ayrıldım biçimde==, yakası burmalı, siyah mintanının üzerine kartal kanat attığı ceketini [جاكت] arada bir düzelterek fiyakalı fiyakalı bağıran İskete Ali, Daniş Nüzhet’in geçtiğini görünce, komşu manav Rıza Efendi’ye işaret etti:
+İnce padavra tahtalarıyla küçük bir yangın arsasına üstün körü yapılmış karpuz sergisinin önünde; omuzundan ilikli, `yardan ayrıldım biçimde`, yakası burmalı, siyah mintanının üzerine kartal kanat attığı ceketini [جاكت] arada bir düzelterek fiyakalı fiyakalı bağıran İskete Ali, Daniş Nüzhet’in geçtiğini görünce, komşu manav Rıza Efendi’ye işaret etti:
 
-“Uyuklama moruk! ==Mal dediğinin gelinlik kız gibidir, methini etmezsen kısmeti çıkmaz==... Mahallenin yabancılarına kendini tanıt be babacım!”
+“Uyuklama moruk! `Mal dediğinin gelinlik kız gibidir, methini etmezsen kısmeti çıkmaz`... Mahallenin yabancılarına kendini tanıt be babacım!”
 
 Rıza Efendi, parmaklarını tükrükleyerek pos bıyıklarını kıvırıyordu:
 
@@ -639,7 +639,7 @@ Dükkanının dış camekânını silen manifaturacı Setrak, elindeki kirli bez
 
 Daniş Nüzhet hep aynı ağır adımlarla yoluna devam ediyordu. Esnafın kinayelerini anlayamamıştı fakat tam köşeyi döneceği zaman İskete Ali’nin avazı onu hayretle yerinde çiviledi. İsketenin sesi borusunun önüne cigara kağıdı konmuş bir zurna gibi çatlak çatlak çıkıyordu:
 
-“Mahalleye zengin, Paşazade kiracılar geldi diye aval gibi sevinmiştik be ağabeyciğim... İki karpuz alıversen günaha mı girersin be kişizadem! Fukarayız işte... Sabahtan akşama kadar gırtlağını patlat, bir papele susta dur. Kazanacağın para yüz elli dirhem arnavutuna meze olmaz be civanım! Gün görmüş adamsın be Rıza Efendi, ==kuru lafa kayık yanaştıran yok==...”
+“Mahalleye zengin, Paşazade kiracılar geldi diye aval gibi sevinmiştik be ağabeyciğim... İki karpuz alıversen günaha mı girersin be kişizadem! Fukarayız işte... Sabahtan akşama kadar gırtlağını patlat, bir papele susta dur. Kazanacağın para yüz elli dirhem arnavutuna meze olmaz be civanım! Gün görmüş adamsın be Rıza Efendi, `kuru lafa kayık yanaştıran yok`...”
 
 > [!NOTE] Susta durmak (İtal. *sosta*: Köpek)
 > 1. (Köpek) Arka ayakları üzerinde durur hâle gelmek. 
@@ -651,7 +651,7 @@ Manifaturacı Setrak çok ciddi bir tavırla:
 
 İskete hiç oralarda değildi:
 
-“Çenen pırttı be ahbar! Bana racon kesme... Afili nağmeleri senden mi öğreneceğim. ==Zuhuride balamaya çıkan enayi gibi== ikide birde yumurtladığın lügatlar bizim işportada bulunur! Dimaçdimaç eczahane kirtaskor... Kalp beşliği yutturmuşum gıylâs [غيللاس]... ==Aftos piyos iki tavuk bir horoz==...”
+“Çenen pırttı be ahbar! Bana racon kesme... Afili nağmeleri senden mi öğreneceğim. `Zuhuride balamaya çıkan enayi gibi` ikide birde yumurtladığın lügatlar bizim işportada bulunur! Dimaçdimaç eczahane kirtaskor... Kalp beşliği yutturmuşum gıylâs [غيللاس]... `Aftos piyos iki tavuk bir horoz`...”
 
 Daniş Nüzhet’in küçük bir {{< orig ot="tevakkuftan" tr="bekleyişten">}} sonra yoluna devam ettiğini görmüştü.
 
@@ -668,7 +668,7 @@ Esasen yemekle pek başı hoş değildi. Bazen misafiri olur, ayda yılda canı 
 
 “Tuhaf şey,” diyordu, “bu da ilk defa başıma geliyor!”
 
-Buna lüzumundan fazla ehemmiyet verdiğini düşündü: “Karpuzcunun terbiyesizliği,” dedi. Dalgın dalgın yaya kaldırımını takip ederken yakında manalı, kesik bir öksürük duydu.`11` Önünden geçtiği evin kafesi arkasında bir kadın hayali gördü fakat bunu bir tesadüfe hamlederek yürüdü. Evin kapısından girerken ayağı altında bir şey hışırdadı; yerde kenarı çiçekli bir zarf duruyordu. Merakla eğilip aldı. Zarfın üzerine, hiç tanımadığı bir yazı ile ismi yazılmıştı. Mektubun şeklinden cinsini, nev’ini anlamak güç değildi. Zarfı tereddütle açtı ve içinden yine kenarı çiçekli bir kâğıt çıkmıştı. Kurşun kalem ile yazılmış, bozuk imlalı, eğri büğrü yazıyı güçlükle okuyor fakat bir kelimesini bile anlamıyordu.
+Buna lüzumundan fazla ehemmiyet verdiğini düşündü: “Karpuzcunun terbiyesizliği,” dedi. Dalgın dalgın yaya kaldırımını takip ederken yakında manalı, kesik bir öksürük duydu.<kbd>11</kbd> Önünden geçtiği evin kafesi arkasında bir kadın hayali gördü fakat bunu bir tesadüfe hamlederek yürüdü. Evin kapısından girerken ayağı altında bir şey hışırdadı; yerde kenarı çiçekli bir zarf duruyordu. Merakla eğilip aldı. Zarfın üzerine, hiç tanımadığı bir yazı ile ismi yazılmıştı. Mektubun şeklinden cinsini, nev’ini anlamak güç değildi. Zarfı tereddütle açtı ve içinden yine kenarı çiçekli bir kâğıt çıkmıştı. Kurşun kalem ile yazılmış, bozuk imlalı, eğri büğrü yazıyı güçlükle okuyor fakat bir kelimesini bile anlamıyordu.
 
 “*Gece sefası... Çünkü lakin... Ah lakin!*” Mektup aralarında hiçbir münasebet olmayan çiçek, nebat isimleriyle dolu idi. Mektup elinde hayret ve merakla düşünürken dimağında küçük bir ışık yandı. Çocukluğunda konakta, –herhalde Eda Teyze’nin olacak– *Çiçeklerin Dili* adlı bir kitap görmüş ve o kitapta “çiçek isimlerinin” aşıkane manaları olduğunu anlamıştı. Mektupta imza yerine, yalnız, ucu kıvırcık bir “M [م]” vardı. Mektubun bir “ilan-ı aşk” olduğu muhakkaktı. Lakin bu “çiçekli şifreleri” halletmek de ayrı ve güç bir mesele idi... Mahalledeki kızların, genç kadınların isimlerini bilmiş olsaydı, belki “M” şifresinden küçük bir ipucu yakalayabilirdi. Fakat Daniş Nüzhet isimlerini değil, çehrelerini bile vuzuhla tanıyamıyordu. Mahalleye taşınalı ancak bir hafta olmuştu. İlk günler yerleşme telaşıyla etrafını görememişti. Bazen pencereden bakarken, evin önünden genç mahalle kızlarının gülüşe oynaşa, kırılıp dökülerek geçtiklerini görmüştü. Bütün bu neşeli, suni cilvelerin manalarını şimdi anlayabiliyordu.
 
@@ -699,7 +699,7 @@ Daniş Nüzhet, ihtiyatsızlığını pek geç hissetmişti; bu tatlı manzaran�
 
 Güneş, mescidin basık kubbesi arkasından günün bütün renk ve ışıklarını soldurup karartarak çekilince, odanın boşluğu Daniş Nüzhet’e hüzün vermişti. Lakin lambayı yakmak için kalkıp sofaya çıkmaya üşeniyor, mangal kenarında uyuklayan bir kedi rehavetiyle geriniyor, geriniyordu...
 
-Evvela bir iki akort nağmesinden sonra bir ut, taksime başlamıştı. Daniş Nüzhet alafranga, alaturka diye sınıf sınıf ayıracak kadar musikiye meraklı ve aşina değildi. Hoşuna giden her havayı aynı lezzet, aynı dikkatle dinlerdi. Uda refakat eden ses de pürüzsüzdü. Bu gamlı musiki Daniş Nüzhet’in damarlarına bir {{< orig ot="münevvim" tr="uyuşturucu">}} gibi yavaş yavaş yayılmaya başladı.`12`
+Evvela bir iki akort nağmesinden sonra bir ut, taksime başlamıştı. Daniş Nüzhet alafranga, alaturka diye sınıf sınıf ayıracak kadar musikiye meraklı ve aşina değildi. Hoşuna giden her havayı aynı lezzet, aynı dikkatle dinlerdi. Uda refakat eden ses de pürüzsüzdü. Bu gamlı musiki Daniş Nüzhet’in damarlarına bir {{< orig ot="münevvim" tr="uyuşturucu">}} gibi yavaş yavaş yayılmaya başladı.<kbd>12</kbd>
 
 O geceye kadar eve hep geç gelmiş, mahalleyi hemen hemen tamamen uykuda bulmuştu. Bir mahallenin hususiyetlerini anlamak, görmek, oranın havasına alışıp, zevkine varabilmek için günün her saatini tetkik etmek icap ediyordu.
 
@@ -725,7 +725,7 @@ Daniş Nüzhet, birkaç saatin içinde şahit olduğu küçük küçük vakalar�
 
 “İki odada ışık yandığına bakılırsa haremli, selamlıklı... Bu zamanda keyif için lamba yakılmaz ya?”
 
-“Ee, birader, ==varlığa darlık olmaz==.”
+“Ee, birader, `varlığa darlık olmaz`.”
 
 Daniş Nüzhet’in birden iştahı kapanmıştı, havluyu buruşturarak sofranın üzerine attı, lambayı söndürüp yatak odasına çıktı.
 
@@ -753,13 +753,13 @@ Daniş Nüzhet, uyku sersemliğiyle birden titizlenivermişti:
 
 “Ne hasta, ne bir şey...”
 
-“==Sabahı başına giyip== bu vakitte ne diye seni gönderiyor?”
+“`Sabahı başına giyip` bu vakitte ne diye seni gönderiyor?”
 
 “Geceden tenbih ettiydi: *Belki sokağa falan çıkar, evde bulamazsın. Erkenden git, Daniş Bey’i gör,* dedi.”
 
 “Sen Celal’in uşağı mısın?”
 
-“Evet. Celaleddin Bey bu kâğıdı gönderdi.”`13`
+“Evet. Celaleddin Bey bu kâğıdı gönderdi.”<kbd>13</kbd>
 
 Pijamayı don ve gömlek zanneden uşak, Daniş Nüzhet’i kendi gibi bir meslektaş farz ediyordu. Kaba kaba sırıtarak, onun omuzuna vurdu:
 
@@ -798,7 +798,7 @@ Daniş Nüzhet tekrar odasına çıktı, yatağa uzanarak mektubu açtı:
 
 *“O gün neler oldu anlatayım: Öğleden sonra bekleye bekleye ümidimi kesmeye başlamıştım. Yazıhanenin kapısı vuruldu; ben, ilk önce, sen zannettim. Kanapeye uzun oturmuştum, hiç istifimi bozmadan bağırdım: Girme! dedim. Aradan bir iki dakika geçti, kapı açılmadı. Demek ki sen değilmişsin... O halde çok fena bir münasebetsizlik etmişim; hemen kalktım, kapıya koştum. Acayip şey; kapının önünde de kimseler yok! Şöyle koridora bir göz attım, ne görsem beğenirsin! Biri kısa boylu, hayli biçimsiz fakat ikisi ’sırma kâkül, sim gerdan, zülf-i tel tel, ince bel’ {{< orig ot="hulâsa­tü’l-hulâsa" tr="özetin özeti">}}­ harikaların harikası üç kadın merdivene doğru salına salına yürümüyorlar mı? Yazıhanenin kapısını vuranlar mutlaka bunlar olacaktı. Gözlerimle onları takip ediyordum; kısa boylu biçimsizi yürüyüşünden derhal tanıdım: Bizim Saçak Esma değil mi? Malum, nazikaneleri Saçak Esma akıntıya kürek çekmez. Muhakkak mühimce bir işi düştü ve beni tavlamak için âlâlarından iki parça ile yazıhaneye hatır sormaya geliyor! Arkalarından hızlı hızlı yürürken sesleniyordum: Esma Hanım, Esma Hanım... Saçak döndü, {{< orig ot="muğber" tr="kırgın">}} bir eda ile baktı, tekrar başını çevirdi. Yanlarına yaklaştım: Dargın mıyız?*
 
-*“Saçak da nağme mi ararsın? Karı ==bu yaşa gelene kadar kaç alay karga uçurmuş==... Ne ise bir hayli küfür eder gibi çıkıştı, söylendi. Yanındaki yosmaların hatırı için silsileme sövse sesimi çıkarmayacaktım. Saçak da işin farkında idi; tahammülümün derecesini hesaplayarak bir müddet daha serzenişe devam etti...*
+*“Saçak da nağme mi ararsın? Karı `bu yaşa gelene kadar kaç alay karga uçurmuş`... Ne ise bir hayli küfür eder gibi çıkıştı, söylendi. Yanındaki yosmaların hatırı için silsileme sövse sesimi çıkarmayacaktım. Saçak da işin farkında idi; tahammülümün derecesini hesaplayarak bir müddet daha serzenişe devam etti...*
 
 *“Saçağın işi seni alâkadar etmez sanırım. Nişantaşı’nda bir arsası varmış, evkaf sahip çıkmış; halbuki elde senet varmış... İlâh. [vs.] mış, mış, mış... Ben, Esma’yı dinlerken nazeninleri gözden kaçırmıyordum. Vallahi Danişçiğim, ben ömrümde böyle kanı sıcak, ilik mahluklar görmedim... Esma’ya hikâyesini tamamlamaya vakit bırakmadan, kat’i bir tavır alarak: Anladım, dedim ve kestim.*
 
@@ -815,11 +815,11 @@ Daniş Nüzhet tekrar odasına çıktı, yatağa uzanarak mektubu açtı:
 
 *“Tabii ben, bütün bu hikâyelere inanmış göründüm ve toyluk ederek işi cıvıtmadım. Esma bana yarın gelecek, onunla kat’i günü kararlaştıracağız. Yalnız şu var ki asıl mesele bundan sonra başlıyor. Evvela yer meselesi, sonra da dünyalık...*
 
-*“Danişçiğim bilirsin ki ben iki cihetten de fakir ve {{< orig ot="bîkesim" tr="kimsesizim">}}... Senin şimdiki evin bu iş için biçilmiş kaftandır. Dünyalığa gelince, Allah ziyade etsin, efendimizde küflü altınlar tümen tümendir. Mamafih çok para sarf edecek değiliz. ==Sen bana bırak, ben okuyacağım gazelleri bilirim==, on beş yirmi papelle işi altmış altıya bağlarım.*
+*“Danişçiğim bilirsin ki ben iki cihetten de fakir ve {{< orig ot="bîkesim" tr="kimsesizim">}}... Senin şimdiki evin bu iş için biçilmiş kaftandır. Dünyalığa gelince, Allah ziyade etsin, efendimizde küflü altınlar tümen tümendir. Mamafih çok para sarf edecek değiliz. `Sen bana bırak, ben okuyacağım gazelleri bilirim`, on beş yirmi papelle işi altmış altıya bağlarım.*
 
 *“Zaten ne masraf olacak ki. Rakıya, mezeye, yemeğe haydi gitsin gitsin on kâğıt... İşte girdisi çıktısı yirmi. Topyekün olsa olsa otuz beş, kırk...*
 
-*“{{< orig ot="Maahaza" tr="Bununla birlikte">}} benim için masrafa girmeni istemem, ben borcumu ilk müsait zamanda öderim. Muvafakat etmemen için bir sebep göremiyorum. Mutlaka bir cevap ver.”*`14`
+*“{{< orig ot="Maahaza" tr="Bununla birlikte">}} benim için masrafa girmeni istemem, ben borcumu ilk müsait zamanda öderim. Muvafakat etmemen için bir sebep göremiyorum. Mutlaka bir cevap ver.”*<kbd>14</kbd>
 
 Daniş Nüzhet mektubu okuduktan sonra düşünceye daldı. Celal sözüne fazla itimat olunur arkadaşlardan değildi, daima kendi çıkarına bakardı. Her sözünde, yüzde elliden doksan beşe kadar küçücük bir {{< orig ot="tarh ameliyesi" tr="çıkarma işlemi">}} icap ederdi. Daniş Nüzhet, inanmamasına rağmen Celal’in hovardalığa pek düşkün olduğunu biliyordu. Ona ne cevap vermeli, bu kadınları eve almalı mıydı?
 
@@ -930,7 +930,7 @@ Seher’in hiddeti yatışıvermişti:
 
 “Dargın mıyız?”
 
-“Dargın değiliz ama birbirimizden birçok şey saklıyoruz. Siz söylemeyecekseniz ben evvela söyleyim. Dün akşam bizim evin önünden geçiyordu; ne yalan söyleyim, kafesi hafifçe araladım, bir saniye durdu durmadı, hemen yürüdü, geçti.”`15`
+“Dargın değiliz ama birbirimizden birçok şey saklıyoruz. Siz söylemeyecekseniz ben evvela söyleyim. Dün akşam bizim evin önünden geçiyordu; ne yalan söyleyim, kafesi hafifçe araladım, bir saniye durdu durmadı, hemen yürüdü, geçti.”<kbd>15</kbd>
 
 Müzehher parmaklarını çıtlatarak gülümsedi:
 
@@ -952,7 +952,7 @@ Seher, “Mahalleye geldi geleli kimseciklerle ahbap olmadı; azametli bir adama
 
 Kasap Süleyman Efendi, eczacı Vasilaki’nin istediği parçayı keserken homurdanıyordu:
 
-“Şu Daniş Nüzhet Bey yok mu, hani sinirlerime dokunmaya başladı; nedir ondaki kurum? İnsan kurum satar ama ona göre de eli açık olur. ==Beylik, vermekledir==.
+“Şu Daniş Nüzhet Bey yok mu, hani sinirlerime dokunmaya başladı; nedir ondaki kurum? İnsan kurum satar ama ona göre de eli açık olur. `Beylik, vermekledir`.
 
 Vasilaki gözlüğünü düzeltiyordu:
 
@@ -993,7 +993,7 @@ Kasap, eczacının omzuna vurdu:
 
 Daniş Nüzhet, arkadaşı Celal’i gördükten sonra, mahalleyi tanımak kararını tatbike başladı. Akşam eve dönünce esvaplarını değiştirdi ve kahveye gitti.
 
-Onun kahveye girmesi biraz nazarıdikkat celp etmiş, bütün başlar ona çevrilmişti. Mahalle erkânının hemen hepsi kahvede idi. Daniş Nüzhet’i bekçiyi aramak, sakayı sormak gibi bir iş için geldiğini zannetmişlerdi. Fakat boş bir masaya doğru ilerleyip müsterih, sakin bir tavırla oturunca yüzlerde müthiş bir hayret belirmişti.`16`
+Onun kahveye girmesi biraz nazarıdikkat celp etmiş, bütün başlar ona çevrilmişti. Mahalle erkânının hemen hepsi kahvede idi. Daniş Nüzhet’i bekçiyi aramak, sakayı sormak gibi bir iş için geldiğini zannetmişlerdi. Fakat boş bir masaya doğru ilerleyip müsterih, sakin bir tavırla oturunca yüzlerde müthiş bir hayret belirmişti.<kbd>16</kbd>
 
 Daniş Nüzhet, bu {{< orig ot="mütecessis" tr="meraklı">}} nazarların ağırlığı altında sıkılmış, geldiğine pişman olmuştu. Kahvecinin çırağı soruyordu:
 
@@ -1063,7 +1063,7 @@ Daniş Nüzhet, ellerini ovuşturuyordu:
 
 “Ediyorsa etsin, ne yapalım?”
 
-“Komşular bu saatte uyumuşlardır da.”`17`
+“Komşular bu saatte uyumuşlardır da.”<kbd>17</kbd>
 
 Nemika, Şadan’dan daha fazla gülmemek için dudaklarını ısırıyordu:
 
@@ -1125,7 +1125,7 @@ Bakkal Yanaki, uzun uzun içini çekti:
 
 Kasap Süleyman Efendi, asıl bahsin unutulmasına hiddetlenmişti:
 
-“Tam çekişecek zamanı buldunuz. Evvela mahallenin namusunu kurtaralım. Boşuna geçirecek vaktimiz yok.`18`
+“Tam çekişecek zamanı buldunuz. Evvela mahallenin namusunu kurtaralım. Boşuna geçirecek vaktimiz yok.<kbd>18</kbd>
 
 Hep bir ağızdan tekrar ettiler:
 
@@ -1218,11 +1218,11 @@ Bu suallerin cevapları, umumi gürültü arasında kayboluyordu. Kasap Süleyma
 
 Hacı Kamil Efendi de bet beniz gül gibi olmuştu, kısık kısık bağırdı:
 
-“Seni gidi ==ekinin ahlatı==… Ağzından çıkanı kulağın işitsin... Duyuyorsunuz ya, ey mahalleli, işte bu adamdan davacıyım. Evimi istendiğime kiraya veririm. Ötesine ne karışırım ki… Asıl sen, kızın olacak Müzehher aşüftenin yediği nanelere bak…”
+“Seni gidi `ekinin ahlatı`… Ağzından çıkanı kulağın işitsin... Duyuyorsunuz ya, ey mahalleli, işte bu adamdan davacıyım. Evimi istendiğime kiraya veririm. Ötesine ne karışırım ki… Asıl sen, kızın olacak Müzehher aşüftenin yediği nanelere bak…”
 
-“Gidi ==kuru ağaca kan bulaştıran namerd==... Gül gibi kızıma leke bulaştıracak adam mısın sen?”
+“Gidi `kuru ağaca kan bulaştıran namerd`... Gül gibi kızıma leke bulaştıracak adam mısın sen?”
 
-“Gül gibi kızına geçen bahar gizli gizli içirttiğin ilaçlar ne idi? Eczacısı Vasilaki ile neden o kadar sıkı fıkısın; âlem bilmiyor mu sanıyorsun? Gül gibi kızına bir koca bulabildin mi?”`19`
+“Gül gibi kızına geçen bahar gizli gizli içirttiğin ilaçlar ne idi? Eczacısı Vasilaki ile neden o kadar sıkı fıkısın; âlem bilmiyor mu sanıyorsun? Gül gibi kızına bir koca bulabildin mi?”<kbd>19</kbd>
 
 “Seninle hakime çıkalım da kozumuzu pay ederiz, o zaman...”
 
@@ -1269,7 +1269,7 @@ Kendi kendine söylenerek yürümeye başlamıştı, Daniş Nüzhet’in evinin 
 
 İskete; Celal’i, Daniş Nüzhet zannediyordu:
 
-“Vay devletlim sen misin? Vay kişizadem... Ne o Daniş Beyciğim, mahallenin namusunu kurtarmaya sen niye çıkmadın? ==A İki gözümün hiçbiri==... Kavgaya da kitaksi... Seyri bedava idi be ağabeyciğim, avaloğlu avallar, sandal bedestanında koltuk pazarlığa çıkarır gibi namus arttırıyorlardı... Haraç... Haraç... Üç yüz seksen, üç yüz doksan... Haraç... Dört yüze dayandı mı satıyorum... Sat... tım... Mal sahibi... Elbette mal sahibi... Hepsi de malın gözü be... Ulan karakola gidip ifade vereceklerine bana gelip de ucuz pahalı haraca verdirseler... Sen tanımazsın be Daniş Beyciğim, bunlar hep martavaldır... Müzehher’i bana sor... Seher’i de bilirim; iki sene müezzinle fink etti idi... Şaziye de o kumaştandır... Vasilaki’nin karısına göz ettin mi reçetele yüzde elli iskontaya tabidir. Setrak’ın baldızı senede iki ay ispitalyaya gider, çocuk düşürür ama Setrak enayisine sorarsan daha kız oğlan kızdır... Ben senin gibi olsam bir ayın içinde, vallahi billahi mahalleye duman attırırdım... Toysun be kişizadem...”
+“Vay devletlim sen misin? Vay kişizadem... Ne o Daniş Beyciğim, mahallenin namusunu kurtarmaya sen niye çıkmadın? `A İki gözümün hiçbiri`... Kavgaya da kitaksi... Seyri bedava idi be ağabeyciğim, avaloğlu avallar, sandal bedestanında koltuk pazarlığa çıkarır gibi namus arttırıyorlardı... Haraç... Haraç... Üç yüz seksen, üç yüz doksan... Haraç... Dört yüze dayandı mı satıyorum... Sat... tım... Mal sahibi... Elbette mal sahibi... Hepsi de malın gözü be... Ulan karakola gidip ifade vereceklerine bana gelip de ucuz pahalı haraca verdirseler... Sen tanımazsın be Daniş Beyciğim, bunlar hep martavaldır... Müzehher’i bana sor... Seher’i de bilirim; iki sene müezzinle fink etti idi... Şaziye de o kumaştandır... Vasilaki’nin karısına göz ettin mi reçetele yüzde elli iskontaya tabidir. Setrak’ın baldızı senede iki ay ispitalyaya gider, çocuk düşürür ama Setrak enayisine sorarsan daha kız oğlan kızdır... Ben senin gibi olsam bir ayın içinde, vallahi billahi mahalleye duman attırırdım... Toysun be kişizadem...”
 
 > [!NOTE] Kitaksi (كيتاقسى)
 > Yunanca “koítakse” (κοίταξε) kelimesinden gelmektedir ve kelime anlamı “bak, şuna bak, bak hele” demektir.
@@ -1277,7 +1277,7 @@ Kendi kendine söylenerek yürümeye başlamıştı, Daniş Nüzhet’in evinin 
 > [!NOTE] İspitalya (ايسپيتاليه)
 > *i.* (İtal. *hospitalia*) Hastahane. Bilhassa gayrimüslimler tarafından yaptırılan yoksul/kimsesiz hastahaneleri hakkında kullanılırdı.
 
-Celal ilk sarhoşluktan kurtulmuş, vaziyeti daha salim bir kafa ile tetkike başlamıştı. Polis düdüğü, bekçinin esrarengiz dolaşmaları, sonra köşebaşında mahalle erkanının müzakereleri tehlikeyi anlamaya kafi gelmiş, ona göre çare aramaya koyulmuştu. Daniş Nüzhet’i hemen yatağına yatırmış, Şadan’la Nemika’yı da birer şezlonga uzatarak yalnız başına mücadeleye karar vermişti. Esasen Daniş Nüzhet’ten hayır yoktu; o, yastığa başını koyar koymaz sızmıştı.`20`
+Celal ilk sarhoşluktan kurtulmuş, vaziyeti daha salim bir kafa ile tetkike başlamıştı. Polis düdüğü, bekçinin esrarengiz dolaşmaları, sonra köşebaşında mahalle erkanının müzakereleri tehlikeyi anlamaya kafi gelmiş, ona göre çare aramaya koyulmuştu. Daniş Nüzhet’i hemen yatağına yatırmış, Şadan’la Nemika’yı da birer şezlonga uzatarak yalnız başına mücadeleye karar vermişti. Esasen Daniş Nüzhet’ten hayır yoktu; o, yastığa başını koyar koymaz sızmıştı.<kbd>20</kbd>
 
 Celal, ilk tedbir olmak üzere kapının zilini çıkardıktan sonra vaziyetin alacağı şekle göre sükut edecekti. Maksadı vakit kazanmaktı. Kapının önünde münakaşalar devam ederken o; sıra ile Şadan’ın, Nemika’nın, Daniş Nüzhet’in bileklerini, şakaklarını kolonyalarla ovmuş, alınlarına sirkeli bezler koyarak üçünü de nispeten ayıltabilmişti.
 
@@ -1293,7 +1293,7 @@ Celal, İskete’nin omuzuna, tam fiyakalı bir omuzdaş vuruşuyla vurdu:
 
 “Ahbap, seni gözüm ısırıyor ama... Yoksa Sağır Kosti’de beraber çaktık mıydık?”
 
-“Yaşa be arkadaş, erkek olan işte senin gibi içmeli... Sarhoş olmuyorsun, gördün mü, hemen nasıl tanıdın?”`21`
+“Yaşa be arkadaş, erkek olan işte senin gibi içmeli... Sarhoş olmuyorsun, gördün mü, hemen nasıl tanıdın?”<kbd>21</kbd>
 
 “Tanıdım, Kadri Bey... Tanımaz mıyım? Emret, hani ayak türabiyim...”
 
@@ -1358,7 +1358,7 @@ Komiser, mektubu açıp da “Daniş Nüzhet” imzasını görünce hayretle du
 
 *Dün gece evimin önünde bazı gürültüler duymuş ehemmiyet vermemiştim. Fakat bir aralık benim ismimin de kavgaya karıştırıldığını duydum. Hatta zannedersem kapımın önünde de bir hayli münakaşalar oldu. Bütün bu rezaletler, mahallenin namusunu kurtarmak içinmiş... Bunun ne dereceye kadar yerinde bir münakaşa olduğunu bilemem; yalnız pek muhterem mahalle erkanına söyleyebilirsiniz ki ben, namusumu kurtarmak için mahalleden çıktım...*
 
-*Bir arkadaşım gelip eşyaları taşıyacak, zat-ı alilerinden küçük bir muavenet talebinde bulunuyorum... İlh ilh."*`22`
+*Bir arkadaşım gelip eşyaları taşıyacak, zat-ı alilerinden küçük bir muavenet talebinde bulunuyorum... İlh ilh."*<kbd>22</kbd>
 
 Son
 

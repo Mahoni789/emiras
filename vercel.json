@@ -1,3 +1,0 @@
-{
-  "buildCommand": "GO_VER=go1.23.4.linux-amd64.tar.gz && curl -sL https://go.dev | tar -xz && export PATH=$PATH:$(pwd)/go/bin && hugo --gc --minify"
-}
