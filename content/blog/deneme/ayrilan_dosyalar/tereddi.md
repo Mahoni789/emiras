@@ -1,0 +1,9 @@
+---
+title: "TEREDDİ"
+date: 1928-06-23
+---
+
+Geçenlerde Yusuf Ziya, bu sayfalarda kıymetsiz şair bolluğundan şikâyet ediyordu. Dikkat edilse görülür ki, bu arzu edilmeyen bereket yalnız bir tek sahaya münhasır değildir. Son senelerde nasıl birçok tahsilsiz kalmış gençler, bilginin bir kıymet teşkil etmediğini zannettikleri şiir sahasına hücum ettilerse, sanayi-i nefisenin diğer şubeleri de aynı cinsten bir karınca kalabalığı istilâsı altında kaldı. Şimdi, şiirde olduğu gibi, musikide de, resimde de üstadın bilgisi, şımarık şâkirdi, ancak güldürebiliyor. Çalışmağa, çabalamağa, yorulmağa, öğrenmeğe bağlı ne varsa, bunlar ruh cevherinin cilâsını söndüren bir leke addedildi. Doğru dürüst bir cümle düzemeyenler, sakat lisanın hiç kimseye ıyan olmayan birtakım gizli cazibelerinden bahsettiler. Bir göz, bir kulak, bir burun, bir el çizmesini bile öğrenemeyenler, çarpık hatlarında hiç kimseye nasip olmamış dâhiyâne bir cüret bulunduğunu iddia ettiler. İş bir acemilik yarışı hâlini alınca, artık çırağın ustaya tefevvuku kadar tabiî ne olabilirdi? Zamanımızda her memleketin bir kısım gençliğine sirayet ettiği söylenen bu cehalet mezhebinin Bergson’un Sorbonne Darulfünunu’ndaki derslerinden doğmuş bir felsefi buhran şeklinde göstermek ve “intuitionisme”, “subjectivisme”, “belfego-ristme” gibi isimlerle süsleyerek ona haiz olmadığı ciddiyeti izafe etmek isteyenler oldu. Fakat beyhude! Bazı bedbinlere göre, bütün bunlar, erkek zekâsının nâmüsait birtakım içtimaî şerait altında yorulup inhitata düştüğünü ve diğer bir zekâya, kadın zekâsına mevkiini terketmek üzere bulunduğunu gösteren yeni bir insanlık tarihi başlangıç alâmetlerinden başka bir şey değildir. Eğer böyle ise, biz erkekler, zekâmızın tereddisi alacalığında, kadınlar elinde yarınki esaretimizi düşünüp şimdiden ağlayalım.
+
+> [!NOTE]
+> İkdam, nu. 11197, 23 Haziran 1928

@@ -1,0 +1,114 @@
+.separator {
+  margin: 1.5rem 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.45rem;
+
+ color: #6c7680;
+  opacity: 0.75;
+}
+
+.dark .separator {
+  color: #8f9bb3;
+}
+
+.separator-small,
+.separator-large {
+  line-height: 1;
+}
+
+.separator-small {
+  font-size: 1rem;
+}
+
+.separator-large {
+  font-size: 2rem;
+  position: relative;
+  top: -0.05em;
+}
+
+.poem {
+  font-size: 1rem;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0 auto 1rem auto;
+}
+
+.poem-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.poem-author {
+  font-style: italic;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  color: #6c757d;
+}
+
+.poem-content {
+  margin: 1rem 0;
+}
+
+.poem-line {
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+.poem-break {
+  margin: 1rem 0;
+}
+
+.poem-author-end {
+  # margin-top: 1rem;
+  font-style: italic;
+  font-size: 0.9rem;
+  text-align: right;
+  # border-top: 1px solid #eaecef;
+  padding-top: 0.5rem;
+  # display: inline-block;
+}
+
+.orig-paren {
+  display: inline;
+}
+html.view-orig-only .orig-paren {
+  display: none;
+}
+html.view-trans-only .orig-paren {
+  display: none;
+}
+
+.orig-text {
+  font-style: normal;
+}
+html.view-both .orig-text, .orig-paren {
+  font-style: italic;
+  color: #6c7680;
+}
+
+.dark orig-text{
+  color: #8f9bb3;
+}
+.trans-text {
+  display: inline;
+}
+
+/* Sadece çeviri modu */
+html.view-trans-only .orig-text {
+  display: none;
+}
+html.view-trans-only .trans-text {
+  display: inline;
+}
+
+/* Sadece orijinal modu */
+html.view-orig-only .trans-text {
+  display: none;
+}
+html.view-orig-only .orig-text {
+  display: inline;
+}

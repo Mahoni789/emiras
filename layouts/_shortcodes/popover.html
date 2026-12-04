@@ -1,0 +1,24 @@
+{{- $title := .Get "title" | default "" -}}
+{{- $content := .Get "content" | default "" -}}
+{{- $placement := .Get "placement" | default "auto" -}}
+{{- $trigger := .Get "trigger" | default "click" -}}
+
+<span class="inline-popover-text" 
+      style="cursor: pointer; border-bottom: 1px dashed;"
+      data-bs-toggle="popover" 
+      data-bs-placement="{{ $placement }}" 
+      data-bs-trigger="{{ $trigger }}"
+      title="{{ $title }}" 
+      data-bs-content="{{ $content | safeHTML }}">{{ .Inner }}</span>
+
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    var popoverTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="popover"]'))
+    var popoverList = popoverTriggerList.map(function (popoverTriggerEl) {
+        return new bootstrap.Popover(popoverTriggerEl, {
+            // Dışarıya tıklanınca kapanmasını sağlar
+            trigger: popoverTriggerEl.getAttribute('data-bs-trigger') || 'click'
+        })
+    })
+});
+</script>

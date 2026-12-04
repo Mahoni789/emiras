@@ -1,0 +1,21 @@
+<script>
+(function () {
+  const modes = ['trans-only', 'both', 'orig-only'];
+  let mode = 'both';
+
+  try {
+    const saved = localStorage.getItem('origViewMode');
+    if (modes.includes(saved)) {
+      mode = saved;
+    }
+  } catch (_) {}
+
+  document.documentElement.classList.add('view-' + mode);
+})();
+</script>
+
+{{ $origJS := resources.Get "js/metin-toggle.js" | minify | fingerprint }}
+<script src="{{ $origJS.Permalink }}" defer></script>
+
+{{- $style := resources.Get "css/custom.css" | minify | fingerprint -}}
+<link rel="stylesheet" href="{{ $style.RelPermalink }}" integrity="{{ $style.Data.Integrity }}" crossorigin="anonymous">

@@ -1,0 +1,15 @@
+---
+title: "Bir Mülevves Münakaşanın Faydası"
+date: 1928-08-05
+---
+
+Hayal kuvvetiyle icat edilen fakat icat edilmeğe değmez derecede adi bir kari heyulasının sözde gönderdiği bir mektupta, geçen bir yazımızda münderiç merhum Fikret’in şair Safa Bey’e ait bir beyti tekzip edilmek isteniliyor. Hiç bu kadar telaşa mahal yoktu. Bu iki mısraın şahadetini bir tarafa bıraksak bile meşhur Teceddüd Edebiyatı Tarihi’nde merhum Safa Bey’e ancak yarım sayfa tahsisini kafi gören müverrih ve münekkit İsmail Habib Beyefendi’nin tercüme-i hal kısmında yazdığına göre merhum, Mekke’de doğmuş (Mekke’de doğmak Arap olmak için kafi olduğunu muarızımızdan öğrendik), fakat aslı Trabzonlu imiş. Diğer taraftan, vasi tetebbuu ve sayısız neşriyatıyla tanınmış bir muharririmiz de tevellüt itibariyle Arap olan müteveffa şairin aslen Arnavut olduğunu isteyene delâili ile isbat ediyor.
+
+Fakat bütün bu delillerin kıymet ve ehemmiyeti, mana ve delaleti ancak karşımızdaki muarızımızın zihniyetine göredir. Muharrir taslağı bütün değersizliğine rağmen ‘Türküm” dedikçe, Teşkilat-ı Esasiye kanunu ona bu sıfatı vermekte tereddüt etmeyecektir. Büyük milletler harslarını temessül edenleri benimsemeği bir şeref ve haysiyet meselesi addederler.
+
+Magrip ufuklarına doğru uzaklaşan cehalet ordusunun son siyah ejderlerinden birini teşkil eden ve kalemimizin ucu kamına dokunur dokunmaz, bağırsaklarının bütün muhteviyatı yere boşanan muarızımız, aciz bir gayz ve gazabın son perdelerinde küfrederken bile, bize, ya seydi, eynelcevab (Arapça da biliyor. Mekkeli değil mi?) Esseyid gibi, hiçbir mana ifade etmeyen kelimelerden başka söyleyecek bir şey bulamadığını göstermekle nasiyemizin temizliğini artık gayr-ı kabil-i taarruz bir hale getirdikten sonra, şimdi hariçten mevhum yardımlar toplamakla kuvvetini tazelemek istiyor. Öteden beri tanınmış muharrirlere çatmakta bir şöhret yolu arayan bir rakiple münakaşayı kabule tenezzül ettiğimden bana sitem eden yüzlerce kari ve dostun bu münasebetle tecelli eden teveccüh ve muhabbetlerini kale almaksızın bu iğrenç münakaşada kendisine taraftar olan muhayyel bir “Ahmed Şevki”ye mukabil, üç, dört gün evvel Milliyet’te intişar eden satırların tokadını kendisine hatırlatmak acaba kifayet etmez mi? O satırlar, bir hayalin fısıltısı değil, fakat bütün bir fikir sisteminin nefret ve istikrahının mehib infilakı idi. Falih Rıfkı’nın sert sesine bugün baş makalemizde, milliyet cereyanının lâyemut alemdarlarından birinin tunçtan sadası inzimam ediyor.
+
+Hasılı, şu iğrenç müşatemenin şu faydası oldu ki, ırk ithâmâtını namuslu adamlara karşı bir şantaj vasıtası olarak kullanmak isteyenler, bundan böyle bu silâhın, hasmımız elindeki mahut tahta zülfikar gibi, rüzgâr doğrayıp, hava biçmekten başka bir şeye yaramadığını ve kafasını kestiği adamın, aynı anda bir kahkaha fırlatmasına mâni olmadığını anlamışlardır.
+
+> [!NOTE]
+> İkdam, nu. 11237, 5 Ağustos 1928

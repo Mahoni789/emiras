@@ -1,0 +1,8 @@
+{{ $ot := .Get "ot" }}
+{{ $tr := .Get "tr" }}
+<span class="orig-wrap">
+  <span class="trans-text">{{ $tr }}</span>
+  {{ if $ot }}
+    <span class="orig-paren">(</span><span class="orig-text">{{ $ot }}</span><span class="orig-paren">)</span>
+  {{ end }}
+</span>
