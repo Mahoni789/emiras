@@ -6,7 +6,6 @@ lastmod: 2026-12-08
 description: "Mahmut Yesari'nin 1926 yılında Papağan dergisinde 22 bölüm halinde tefrika edilen, İstanbul'un geleneksel mahalle kültürü ile alafranga yaşam arasındaki çatışmayı mizahi bir dille ele alan eseri."
 type: book
 book_kind: book
-authors: [mahmut-yesari]
 sidebar_root_for: self
 sidebar_root_link_self: true
 outputs: [HTML, print, markdown]
