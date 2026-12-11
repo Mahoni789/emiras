@@ -18,8 +18,8 @@ cascade:
   theme_color_dark: '#a78bfa'
   type: blog
   navbar_autohide: false
+  blog_index_toggle: true
   footer_style: slim
-  reading_time: true
   feedback: false
   sidebar_expanded: false
 ---

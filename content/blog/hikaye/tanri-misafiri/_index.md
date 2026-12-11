@@ -5,5 +5,4 @@ cascade:
     - "resat-nuri"
   categories: ["hikaye"]
   tags: ["eski yazı"]
-  showEdit: true
 ---

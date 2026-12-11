@@ -4,6 +4,7 @@ slug: "bir-yudum-su"
 authors: ["kenan-hulusi"]
 date: 1928-08-15
 tags: [meşale]
+page_context_menu: false
 ---
 
 ## 1

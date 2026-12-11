@@ -3,7 +3,7 @@ title: Ya Ölmeseydi
 weight: 10
 ---
 
-![Terika Başlığı](title.png)
+![Terika Başlığı](title.svg)
 
 > [!NOTE] *İleri*’nin Tefrikası
 > 
@@ -22,7 +22,7 @@ Hafız İrfan Bey, çok vakit, haremi Fitnat Hanım’la görüştüklerinde Zer
 
 “İrfan Bey, sen böyle manasız bir ilmin büyük âlimi olacağına diş hastalıkları {{< orig ot="mütehassısı" tr="uzmanı">}} olsaydın bugün hiç olmazsa bir ev sahibi olurduk, Zerrin böyle çeyizsiz kalmazdı. Bu muharebede paranın ne ehemmiyeti kaldı. Halbuki sen ancak bir miralay maaşı alıyorsun. Ya ötekiler? Bir dişçiye gitsek, ağaına şöyle böyle birtakım yaptırmak için bütün eşyanı satmalısın. Köşebaşı doktoru bile vizitesine bir lira alıyor. A Beyim, bu senin doktorluğun doktorluk değil, âlimlik. En büyük doktor paşalar gelip senin elini öpüyorlar, sana üstad-ı muhterem diyorlat fakat bundan bana ne? Keşke sana büyük âlim demeseydiler de sen, şu karşımızdaki kulak-boğaz-burun doktoru gibi günde sekiz, on lira çıkarsaydın…” [derdi.]
 
-![İrfan Bey](ustat.png)
+![İrfan Bey](baba.svg)
 
 Evet, karı koca, her ikisi parasızlıktan “el-aman!” diyorlardı fakat İstanbul’un ve binaenaleyh bütün Türkiye’nin {{< orig ot="etibbası" tr="doktorları">}} Hafız İrfan Bey’i pek ziyade takdir ettiklerinden ona, memleketimizin en {{< orig ot="benam" tr="ünlü">}} nazariyecilerinden biri nazarıyla baktıklarından, bu zat, doktorlar âleminde istediği gibi bir damat bulabileceğini zannediyordu.
 
@@ -32,7 +32,7 @@ Babasının kızı olduğundan ulûm ve fünun sever, uzun zaman pederinin sözl
 
 Zerrin hanım o yaşa gelinceye kadar hayatında hiçbir inkılap olmamıştı. Orta halli bir aile içinde zaten ne inkılap olabilirdi? Babasının kaymakamlıktan miralaylığa terfii, bir iki defa nişan alması, eserini birkaç kere tab’ ettiği vakit gazetelerin methiyeler ve resimler neşretmeleri hayatın yeknesaklığını pek o kadar değiştiremez. Fakat esasen zeki olan Zerrin Hanım’ın hayattan başka bir {{< orig ot="telezzüzü" tr="zevki">}} vardı: Babasıyla muhabbet etmek. Filvaki@, Hafız İrfan Bey, gayri ameli bir insan olmakla beraber memleketimizin {{< orig ot="erbab-ı danişinden" tr="bilgi sahiplerinden">}}, {{< orig ot="münevveranındandı" tr="aydınlarındandı">}}. Tababet haricinde de her nevi tekamülatı@ takip ederdi. Alakadar olmadığı hiçbir mesele-i ilmiye ve edebiye yoktu. Haremi Fitnat Hanım bunlardan bir şey anlamazdı fakat Zerrin bütün mahrumiyetlerin acısını babasıyla {{< orig ot="musahabe" tr="sohbet">}} etmekle çıkarırdı.
 
-![Zerrin Hanım](zerrin.png)
+![Zerrin Hanım](zerrin.svg)
 
 Vasi malumat, uzun bir tecrübe, tatlı bir dil, {{< orig ot="gıllıgıştan" tr="sinsilikten">}} azade bir kalp. İşte`1` bu hazinelere malik olan Hafız İrfan Bey’in bir de başkaca bir serveti vardı ki o da “idealist” olmasıdır. Zerrin Hanım, daha doğduğu günden beri pederinin “idealizm”ini adeta bir ninni telakki etmiş ve öyle büyümüştü. Daha geniş ve [ferih@rahat] bir cihan; daha ahenktar ve {{< orig ot="haluk" tr="iyi geçinen">}} bir beşeriyet. Muharebe gibi, siyaset gibi, ihtiras gibi alçaklıkları bilmez insanlar. Daha fazla şiir, daha fazla ilim ve hikmet. Hayatta büyük inkılaplar: Bugün huzurlarında rüku ettiğimiz {{< orig ot="uknumlar" tr="esaslar">}} ve {{< orig ot="umdeler" tr="ilkeler">}} –eski devirlerin {{< orig ot="asnamı" tr="putları">}} gibi– uluhiyetlerinden {{< orig ot="hal’ edilmişler" tr="indirilmişlerdir">}}. {{< orig ot="Hulasa" tr="Sözün kısası">}}, başka ufuklar, başka sahalar, başka simalar, {{< orig ot="seyyareler" tr="gezegenler">}}, {{< orig ot="sabiteler" tr="yıldızlar">}}… Etrafında büyük boşluklar gören Zerrin Hanım, babası gibi, böyle edebi ve ilmi {{< orig ot="hayalata" tr="hayallere">}} kendisini {{< orig ot="ram edince" tr="bırakınca">}} biraz {{< orig ot="mesudiyet" tr="mutluluk">}} hisseder. Zerrin Hanım’ın esaslı bir noksanı vardır; o da Türkçe okuyup yazmak bilmemesidir. Fransızcada pek {{< orig ot="müterakki" tr="ileri">}} olan İrfan Bey’in kerimesi Türkçe iki satır yazı yazınca, ufak çocukları bile bir kahkahaya giriftar ederdi. Fakat ne yapsın; hiç Türkçe tahsil etmemiş. Garip bir tehabbüli değil mi? Fransa’ya ömründe ayak basmadığı halde oranın lisan ve irfanına tamamıyla {{< orig ot="mütemessil" tr="benzer">}}, buna mukabil, üzerinden ayağını kaldırmadığı, hayatına, hissiyatına, {{< orig ot="âmalına" tr="emellerine">}}, idealine külliyen iştirak ettiği, dilini söylediği vatanın irfaniyatından {{< orig ot="mahcur" tr="men edilmiş">}}.
 
@@ -42,7 +42,7 @@ Zerrin Hanım İstinye’de doğmuş ve büyümüştü. Hayatında en fazla bild
 
 Mektepteki ekserisi Katolik, ekalliyeti Rum ve Ermeni kızlardan, bir alay rahibe ve hemşireden {{< orig ot="maada" tr="başka">}}, Zerrin Hanım’ın pek o kadar bildikleri de yoktur. Babası, annesi, her ikisi de Rumeli muhaciri. Akrabaları yok gibi. Pederin, {{< orig ot="vâkıâ" tr="gerçi">}} birçok hekimler geliyor lakin Zerrin Hanım’ın bunların musahebelerinden pek ziyade istifade ettiği yok; yalnız pederinin sabıka asistanı doktor Halim Hilmi Bey var. O, mütemeyyiz@seçkin bir genç. Yirmi sekiz yaşında ya var, ya yok. Gayet utangaç, çok terbiyeli, ilim ve marifeti paradan ziyade sever. Asla ameli değil. Ne yazık ki o da fizyolojiyle uğraşıyor. İrfan Bey gibi ilelebet fakir kalacak. Zerrin Hanım’ın fikrince, fizyoloji gibi ilimlerle ancak zengin doktorlar, esasen serveti olanlar uğraşmalı. Lakin Halim Hilmi Bey, o fenne âdeta aşık. Üstatla asistan, uzun müddet, bir odanın içinde, dört beş cilt arasında çalışırlar. Halim Hilmi Bey, İrfan Bey’e bir havari, bir büyük adam, bir dahi muamelesi eder. İrfan Bey de Halim Hilmi Bey’i pek sever.
 
-![Halim Hilmi Bey](halim-hilmi.png)
+![Halim Hilmi Bey](genc.svg)
 
 Zerrin Hanım’ı Halim Hilmi Bey’e vermek, bir kere, İrfan Bey’in aklından geçmişti. Bunu günün birinde Fitnat Hanım’a açınca, haremi, “İrfan Bey! Şimdi pencereyi açar, avazım çıktığı kadar, yangın var, İrfan Bey ailesini yakıyor, diye bağırım. İki çıplak hamamda gerek. Ben sana vardım da ne nimete nail oldum? Çırağın da senin gibi para getirmez bir ilim öğrenecek, o da senin gibi ölünceye kadar ufak bir maaşla kalacak. Ben yandım, kızımı da mı yakacaksın?” diye üzerine hücum etmişti. Hafız İrfan Bey, hemen susmuş, hiçbir ses çıkarmamış ve Fitnat Hanım sükunet bulduktan sonra, “Fitnatçığım, doktor Halim de, Zerrin de kardeşlerdir,” demişti.
 
@@ -52,7 +52,7 @@ Fakat bu {{< orig ot="nesayihe" tr="nasihatlara">}} rağmen doktor Hafız İrfan
 
 Fakat Fitnat Hanım çok cadaloz bir kadındır. Yaşı ileriledikçe, Fitnat Hanım’ın çenesine de büyük bir kuvvet gelmiştir. Zerrin Hanım’ın evde kalması bir türlü işine gelmiyordu. İrfan Bey’den bir hayır gelmeyeceğini gören Fitnat Hanım, bizzat tahkikata girişti.
 
-![Fitnat Hanım](anne.png)
+![Fitnat Hanım](anne.svg)
 
 Damat olabileceklerin içinde henüz yeni yetişen, her gün serveti gibi şöhreti de artan Halepli bir doktor var. Anası mı Türk, babası mı Arap yoksa bir aksi mi, hasılı, her iki milliyeti haiz doktor Ahmet Muhammet Bey fena değil. Vâkıâ dili biraz İstanbulluya benzemiyor. Yüzünde bir Halep çıbanı lekesi var. Biraz da esmer fakat bunların ne zararı olabilir? Diyorlar ki Ahmet Muhammet Bey’in muayenehanesi Köprübaşı gibi kalabalıkmış; günde otuz hastaya bakıyormuş. Lastikli tekerlekli arabası, Nişantaşı’nda on odalık apartmanı, daha neleri ve neleri var. Bu Ahmet Muhammet Bey, bütün gençler gibi, Hafız İrfan Bey’e pek hürmet ediyor. Hatta geçende bize bir top Şam kumaşı gerirmişti. Sonra beyefendiden bir fotoğraf istedi. İlahi bey! Zavallının resmi de yokmuş. Ahmet Muhammet Bey ısrar eder. İrfan Bey parasız. Nihayet ay başını bekledi; bir resim aldırdık…
 
@@ -88,7 +88,7 @@ Doktor Ahmet Muhammet Bey, herhalde, Zerrin Hanım’dan daha memnundu. Bu memnu
 
 Nikah ve izdivaç mayısın haftasına kararlaştı fakat ondan evvel Fitnat Hanım’ın kalp hastalığı gittikçe artmıştı. Kerimesinin {{< orig ot="mürüvvetine intizar ederken" tr="düğününü beklerken">}} Fitnat Hanım yatağa düştü. Nikah ve zifaf, tabiatıyla tehir edildi. Mektebi Tıbbiye dahilinde ve haricinde ne kadar mütehassıs ve doktor varsa, en aziz dost ve üstatları Hafız İrfan Bey’in haremini {{< orig ot="tahlise" tr="kurtarmaya">}} koştular. İlim ve fennin son {{< orig ot="terekkiyatı tatbik edildi" tr="gelişmeleri uygulandı">}}. Damat namzedi Ahmet Muhammet Bey hastanın tedavisi, iaşesi, {{< orig ot="irahesi" tr="rahatı">}} için her ne lazımsa, onları her gün, otomobille İstinye’ye getiriyor, bizzat kaim validesine bakıyor ve beş on dakika da {{< orig ot="namzediyle" tr="nişanlısıyla">}} görüşüyordu. Az vakit içinde, Ahmet Muhammet Bey, Zerrin Hanım’a iki bin liralığa yakın mücevher hediye getirmişti. Zavallı Fitnat Hanım, ölüm döşeğinde, hem bunlardan memnun oluyor hem de akıbetinin pek yakın olduğunu görüyordu.
 
-![Doktor Ahmet Muhammet Bey](zevc.png)
+![Doktor Ahmet Muhammet Bey](koca.svg)
 
 Yüz gün kadar yatakta yattıktan sonra Fitnat Hanım vefat etti. Zerrin Hanım, validesini daha ziyade sevdiğini o zaman anladı. Hafız İrfan Bey, birdenbire beş yaş daha ihtiyarladı; âdeta çöktü. Matemden sarfınazar, büyük bir samimiyet dairesinde, bir perşembe İstinye’de nikah kıyıldı. Hafta geçmeden Zerrin Hanım Nişantaşı’nda kocasının apartmanına {{< orig ot="nakil etti" tr="taşındı">}}.
 
@@ -206,7 +206,7 @@ Gerçek! Koca muhabbeti, aile muhabbeti, hayatı kalmadıktan sonra vakarını b
 
 Bu tekamülatla|gelişimle muvaziyen|paralel, asistan doktor Halim Hilmi Bey de zihnen ve muaşeretçe terakki ediyordu. Bunun saiki, acaba neydi? Bittabi bu genç ve güzide doktorun kabiliyetinin bu cihette bir âmil olduğu inkar edilemez fakat üzümler birbirine baka baka kararırlarmış, derler. Bunun gibi, Zerrin Hanım’ın tevaggulatı|gayretleri, inhimakları| tutkuları, tetkikatı, mütalaaları –gayri mahsus bir surette– doktor Halim Hilmi’nin de tekamülatına|gelişimine saik oldu.
 
-![Ayyaş Ahmet Muhammet Bey](zevc-iciyor.png)
+![Ayyaş Ahmet Muhammet Bey](koca-iciyor.svg)
 
 Mübahaseleri {{< orig ot="tenvi etmek" tr="çeşitlendirmek">}}, şenlendirmek için Halim Hilmi, günün bir kısmını ihtisasından başka ilimlerin, edebiyatın mütalaasına hasretti. Gece babasının odasına geldiği vakit Zerrin Hanım, âdeta bir encümeni danişe dahil olduğunu zannediyordu. Halim Hilmi Bey, her defasında yeni bir mübahase zemini bulur yahut musahebeyi istediği bir zemine irca ederdi.
 
