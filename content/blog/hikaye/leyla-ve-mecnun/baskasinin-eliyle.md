@@ -17,7 +17,7 @@ Bir yabancının size böyle hitap etmesine hayret edeceksiniz fakat ben sizin y
 Bu gecenin saadetini düşündükçe çıldırıyorum. Eminim ki siz de onu unutamayacaksınız. Kendi hesabıma hiç bir iddiada bulunmaya cesaretim yok. Fakat bana İstanbul’un en güzel kadını diyorlar. İlk bakışta belki siz de onlara hak verirsiniz. Senelerden beri kalbimde biriken bütün hicranlara nihayet verecek o güzel geceye =intizaren= sizi =kemal i iştiyakla=… selâmlarım.”
 
 Necmiye”
-{.text-right}
+{.text-end}
 
 Boksör Vehip, bu mektubu elinde evirip çeviriyor, tekrar tekrar okuyordu. Bu, ne hatır ve hayale gelmez bir macera idi. Senelerden beri en büyük bir aşkla sevilmişti de haberi olmamıştı. Bu Necmiye Hanımın söyledikleri acaba doğru muydu? Sahiden on sene kendisini çılgınca sevmiş miydi? Ne şekilde, ne seviyede, ne ahlâkta bir kadındı? Temin ettiği kadar güzel miydi? O derece olmasa bile, herhalde hoş bir şey olacaktı. Ya zannettiği gibi değil de, âdi bir macera kadını ise…
 

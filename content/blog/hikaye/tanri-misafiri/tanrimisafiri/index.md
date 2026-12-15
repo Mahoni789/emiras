@@ -27,8 +27,6 @@ Müzeyyen, cumbanın kafesine abanmış, kapıyı çalanı seçmeye çalışıyo
 
 “Efendi baba, galiba sarıklı bir adam,” dedi.
 
-
-
 Hacı Ali Efendi hayret etti: “Sarıklı adam kim acaba; dilenci olmasın sakın? Haydi Elif ablaya haber ver.”
 
 Elif abla, evin aşçısıydı. Kulağı ağır işittiği için, kapının çalındığını daima yukarıdan haber vermek lâzım gelirdi.

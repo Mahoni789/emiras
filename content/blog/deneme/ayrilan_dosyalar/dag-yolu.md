@@ -1,5 +1,5 @@
 ---
-title: "DAĞ YOLU"
+title: "Dağ Yolu"
 date: 1928-07-15
 ---
 

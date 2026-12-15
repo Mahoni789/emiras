@@ -34,8 +34,6 @@ Benim içeriye girmemle müessese tam yükünü almış olduğundan konuşmaya b
 
 Kara sakallı efendi aman ne güzel söz söylüyor, neler söylüyordu; âdeta manyatizma olmuştum. Beni bugün buraya mutlaka Allah göndermişti; İstanbul’da değil, dünyanın hiçbir tarafında bu kadar kârlı ve emin bir müessese bulamazdım. Müdür efendinin, bir gazete kenarına yaptığı bir hesap mucibinde benim beş yüz seksen sekiz[^1] buçuk liram, her ay asgari yetmiş lira kâr bırakacak, sene sonunda da ayrıca temettüden hisse alacaktım.
 
-[^1]: Metinde “yedi” yazılmış.
-
 Bu sözlerin tesiri altında ne yaptığımı, ne düşündüğümü bilmeden gömleğimin altındaki cüzdanın iplerini çözüyor, parayı çıkarıyordum.
 
 Müessese müdürü, hesaplarına devam ederek, “Bu beş yüz seksen sekiz[^1] buçuk lira senede bin lirayı mütecaviz kâr getirecek. Anlıyor musunuz, bin lira! Bin lira, tam bin lira,” diyordu.

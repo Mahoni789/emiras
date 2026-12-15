@@ -26,4 +26,4 @@ Filhakika 1 Ağustos, diğer günlerden hiçbir renkle ayrılmadı ve işle, ne�
 O günün polis bilançosu kendi cesaretlerinden ürküp kaldırımlar üzerinde bayılan sarhoş bir Çinli, iki Tunuslu ve bir Lehli komünistin kahramanlığından başka kaydedecek bir şey bulamadı.
 
 > [!NOTE]
-> İkdam, nu. 11223, 11 Ekim 1929
+> *İkdam*, nu. 11223, 11 Ekim 1929

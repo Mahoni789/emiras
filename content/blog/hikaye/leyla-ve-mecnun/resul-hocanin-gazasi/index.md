@@ -30,10 +30,7 @@ Hoca Resul Efendi:
 
 — Malûm-ı samileri olmak gerektir ki hac, salât ve zekât gibi gaza da bir fariza-i dindir, dedi. Cenab-ı Hak bu aciz kuluna henüz bir kâfir kesmek nasip etmedi. Bugün esir aldığın kâfirlerden birini bana ihda et. Onu bu gece burada kesmek suretiyle ibadetimi ifa edeyim.. Ecr-i aziminin bir kısmı da sana aittir.
 
-Murad Paşa oturduğu minderde hafifçe
-
-[Sayfa 10]
-doğrulmuştu. Dudakları ve sakalı heyecanına delâlet edecek bir surette titriyordu:
+Murad Paşa oturduğu minderde hafifçe doğrulmuştu. Dudakları ve sakalı heyecanına delâlet edecek bir surette titriyordu:
 
 — Peki hocam, istediğin bu olsun, dedi.
 
@@ -57,7 +54,7 @@ Resul Efendi'nin gözleri yerinden uğradı. Aklı başından gitti. Kılıcı y
 
 diye çakal gibi bağırıyordu.
 
-***
+{{< separator >}}
 
 Hoca'nın tıraşlı başını, hacıyağı kokası sakalını soğuk su ile yıkadılar. Baygınlığı geçtiği zaman başında bekleyen Serdar Murad Paşa'ya:
 
