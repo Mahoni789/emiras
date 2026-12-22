@@ -2,7 +2,7 @@
     background-image:none;
   }
 
-/* Sadece Arapça (ar) aktif olduğunda çalışacak değişkenler 
+/* Sadece Arapça (ar) aktif olduğunda çalışacak değişkenler */
 @font-face {
   font-family: 'albayan';
   src: url('/fonts/albayan.woff2') format('woff2');
@@ -25,7 +25,7 @@
   --td-heading-font-family: 'aref-ruqaa', 'albayan', sans-serif;
   --td-display-font-family: var(--td-heading-font-family);
 }
-*/
+
 .separator {
   margin: 1.5rem 0;
 

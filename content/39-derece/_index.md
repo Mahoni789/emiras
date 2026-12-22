@@ -14,7 +14,6 @@ cascade:
   theme_color_dark: '#fb923c'
   type: book
   footer_style: slim
-  sidebar_headings: 3
 ---
 
 **39 Derece**, Hikmet Şevki’nin 1928 yılında Son Saat gazetesinde (1251–1266. sayılar) **16 tefrika** halinde yayımlanan uzun hikâyesidir.
@@ -36,7 +35,3 @@ cascade:
 ### Eser Hakkında
 
 Gazete muhabiri **Nihat Şefik**, Samsun’da arkadaşlarıyla gittiği bir sahil barında "Nesrin" adıyla çalışan genç bir kadının, çocukluğunu bildiği Beşiktaşlı **Hakkı Kaptan’ın kızı Nebahat** olduğunu fark eder. Kötü niyetli tavsiyelerle "dans hocalığı" vaadiyle Adana’ya, ardından Samsun’a sürüklenen ve geçim derdiyle bar hayatının çarkına kapılan genç kız, **39 derece ateş** içinde yatağa düştüğü bir gece kendi düşüş hikâyesini Nihat Şefik’e anlatır. Hikmet Şevki, erken Cumhuriyet dönemi taşra barlarını, aile dağılmalarını ve kadınların yaşadığı toplumsal çıkmazları gerçekçi bir dille işler.
-
-### İçindekiler
-
-{{< book-toc depth=1 >}}

@@ -11,9 +11,9 @@ Ben sakin, yumuşak başlı bir adamım fakat ayda yılda bir hiç olmayacak bir
 
 Geçen kış ters dikilmiş bir düğme için karımla dehşetli bir kavga çıkarmıştım fakat maatteessüf Hasibe’nin dili biraz uzuncadır. O söyledi, ben söyledim. Nihayet ağzımdan fena bir söz kaçtı, sevgili karıma “Boş ol, çık evimden,” diye bağırdım.
 
-Hasibe ayılıp bayılmadı, ayaklarıma kapanmadı. Bilakis hiç temkinini bozmadan, “Boşadığına memnun oldum fakat evden sen çıkacaksın. Çünkü evin sahibi benim,” dedi. O vakit pılıyı pırtıyı toplayıp çıkmak lazım geldi.
+Hasibe ayılıp bayılmadı, ayaklarıma kapanmadı. Bilakis hiç temkinini bozmadan, “Boşadığına memnun oldum fakat evden sen çıkacaksın. Çünkü evin sahibi benim,” dedi. O vakit pılıyı pırtıyı toplayıp çıkmak lazım geldi.`98`
 
-{{< separator >}}`98`
+{{< separator >}}
 
 Daha köşe başını dönmeden pişman oldum. Hakikaten fena bir harekette bulunmuştum. Karımın iyi kötü evi ve birkaç parça emlakı vardı. Böyle bir kadından ayrılmak katiyen vicdana ve erkekliğin şanına yakışmazdı. Binaenaleyh sıcağı sıcağına döndüm. Kapıyı çaldım fakat Hasibe pencereden seslendi: “Kimsiniz? Ne istiyorsunuz?
 

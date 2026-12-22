@@ -48,13 +48,14 @@ params:
   ui:
     compare: true
     preset: paper
-    preset_menu: [paper, slate, ink, terminal]
+    preset_menu: [paper, slate, github, ink, news, terminal]
     dark_mode: true
     section_index: cards
     blog_index: cards
     sidebar_menu_foldable: true
     sidebar_icon_policy: groups
     backlinks: true
+    keyboard_nav: false
     # theme_color: '#245f94'
     # typography: system
     # image_zoom: true

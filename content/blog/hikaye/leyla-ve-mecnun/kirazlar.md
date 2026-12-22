@@ -18,13 +18,13 @@ Emlaklarının kirasını hemşehrilerinden bir yaşlı avukat toplar, aydan aya
 
 Evet, para hırsının bu derecesi bana da çok iğrenç görünmüştü fakat sadece, “Hastalık, bu da bir nevi hastalık,” diye cevap verdim, fazla bir şey söylemedim.
 
-{{< separator char=“§” >}}
+{{< separator>}}
 
 Mayıs geldi, karşı bahçe âdeta bir kiraz denizi halini aldı. Eski ev artık büsbütün kaybolmuştu.
 
 Komşunun hakkı varmış. İhtiyarlar, gece gündüz bahçeyi bekliyorlardı. Bir düzine köpek kirazları onlardan daha iyi muhafaza edemezdi. Nihayet meyvelerin toplanma zamanı geldi. İki kanadı birden açılan demir kapının önüne yük arabaları yanaştı ve pazara batmanlarla kiraz gitti.
 
-{{< separator char=“§” >}}
+{{< separator>}}
 
 Temmuz iptidalarındaydı. Bir gün evimin önünde mahalle imamıyla konuşuyordum. Karşı kapıdan ihtiyarların hizmetçisi çıktı, bana doğru geldi. Tatlı bir Rumeli şivesiyle:
 
@@ -42,7 +42,7 @@ Acele işim olmasına rağmen, “Peki, geliyorum,” dedim.
 
 “Hastanın kocasından ganice bir ücret talep ederseniz, fakire bir yerine iki müşteri göndermiş olursunuz. Mahallenin bunlardan başka suretle bir hayır göreceği yok!”
 
-{{< separator char=“§” >}}
+{{< separator >}}
 
 Hastalık, basit bir nezleydi fakat kadın çok ihtiyar olduğu için fena sarsılmıştı.
 
@@ -74,7 +74,7 @@ Sönük, mavi gözlerinden buruşuk yanaklarına yaşlar sızıyordu. İşim bit
 
 Kadının biraz evvel ölmek istemesi gibi ihtiyarın bu sözüne de hayret ettim. Bir hasisin yarı açık bir çekmecede külliyetli para bırakması, sonra evine giren bir yabancıya, “Elini sok da istediğin kadarını al,” demesi garip değil miydi?
 
-{{< separator char=“§” >}}
+{{< separator >}}
 
 Dört gün sonra beni kirazlı eve bir kere daha çağırdılar. İhtiyar kadın epeyce iyilemişti. Bana, kendi eliyle çay pişirmek için ısrar etti. Öteden, beriden konuşmaya başladık. Ümidimin hilâfına bu ihtiyarların sohbetini çok tatlı buldum. Onlara başka bir yerde rastgelmiş olsaydım, “Ne iyi, ne tatlı insanlar,” diyecektim fakat ne mal olduklarını biliyordum.
 

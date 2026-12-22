@@ -26,7 +26,7 @@ Oyunlar da öyledir. Eskiden Türk satranç, dama, tavla oynar idi ve buna kumar
 
 Türklerin böyle her şeye alışmak istidatları bizim için asla iyi bir şey değildir. Bu bir felakettir. Çünkü milliyetin zayıf kalmasına sebep oluyor. İnsan İngilizlere benzemeli vesselam. Şuraya giderler, burada ikamet ederler fakat daima her şeyde İngiliz kalırlar.
 
-***
+{{< separator >}}
 
 İstanbul Türkçesinin abur cuburluğu “temsil” hususunda pek fena neticeleri {{< orig ot="intaç etmiştir" tr="doğurmuştur">}} fakat gelin Türkistan’a hatta Tataristan’a.
 
@@ -56,7 +56,7 @@ Bağdat’taki Arap üdebası gibi biz de lisanımızı {{< orig ot="tenkih etme
 
 Sözün kısası bizde bu ana kadar Türk dilinin doğru ve mükemmel bir sarfı yazılmış değildir. Erbab olanlar toplanıp etraflı bir sarf kitabı yazmalıdırlar.
 
-***
+{{< separator >}}
 
 Abdülhak Hamit Beyefendi ahîren sırf Türkçe manzum bir eser yazdılar. Bunu yakında neşredeceğini ümit ederiz. Bu eser okunduğunda dilimizin nelere kabiliyeti olduğu anlaşılır. Demek ki biraz kendimizi sıkar isek dilimizle pek güzel eserler meydana koyabileceğiz.
 

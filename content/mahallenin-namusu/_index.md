@@ -12,11 +12,10 @@ outputs: [HTML, print, markdown]
 sidebar_root_enabled: false
 sidebar_root_menu: false
 icon: fa-solid fa-book-open
-no_print: true
 no_list: true
 cascade:
-  theme_color: '#047857'
-  theme_color_dark: '#34d399'
+  theme_color: '#cfbaca'
+  theme_color_dark: '#640e61'
   type: book
   footer_style: slim
 params:

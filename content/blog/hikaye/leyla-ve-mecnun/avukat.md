@@ -142,4 +142,4 @@ avukat ve meslek adamı vazifemi yaptım. Şimdi yalnız sizinle iki insan olara
 hesabımız kalıyor ki şimdi onu temizleyeceğiz,” dedi ve cebinden revolverini çıkararak Nihat’a ateş etti.
 
 
-> *Resimli Hikaye*, sayı 6 (Kaynak: Milli Kütüphane)
+> *Resimli Hikaye*, sayı 6

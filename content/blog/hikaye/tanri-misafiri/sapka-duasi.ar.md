@@ -1,5 +1,5 @@
 ---
-title: "شاپق دعاسى"
+title: "شاپقه دعاسى"
 slug: "sapka-duasi"
 publication: "Kelebek, Sayı 6,R.N imzasıyla, “Fes Duası” adıyla"
 date: 1339-05-17

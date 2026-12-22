@@ -54,9 +54,9 @@ Muallim — (Asabi bir hiddetle) İzin almadan söz söylemeyiniz. Eğer bir dah
 
 Talebden biri — Efendim vazife kaç sahife dolsun?
 
-Muallim — (Selam vermeden dalgın dalgın kapıdan çıkarken) Kaç sahife olursa olsun…
+Muallim — (Selam vermeden dalgın dalgın kapıdan çıkarken) Kaç sahife olursa olsun…`117`
 
-{{< separator >}}`117`
+{{< separator >}}
 
 (Birkaç dakika sonra müdür odasında)
 
