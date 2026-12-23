@@ -26,7 +26,7 @@ installments: 24
 
 **Amcamın Serveti**, 4 Teşrinievvel 1340 (4 Ekim 1924) ile 27 Teşrinievvel 1340 (27 Ekim 1924) tarihleri arasında *İleri* gazetesinin 2379–2402. sayılarında, toplam 24 bölüm halinde yayımlanmış bir tefrikadır. Tefrikada yazar adı belirtilmemiştir.
 
-Selanik'te yaşayan yetim Ferdi'nin, büyük ticari hayaller peşinde koşan eniştesi/amcası Tevfik Bey'in peşinden İstanbul'a gelişini, II. Meşrutiyet'in ilanı (Temmuz 1908) atmosferini ve bitmek bilmeyen zenginlik hülyalarının yarattığı hayal kırıklıklarını anlatan eser; dönem atmosferini sade ve samimi bir dille yansıtır.
+Selanik'te yaşayan yetim Ferdi'nin, büyük ticari hayaller peşinde koşan amcası Tevfik Bey'in peşinden İstanbul'a gelişini, II. Meşrutiyet'in ilanı (Temmuz 1908) atmosferini ve bitmek bilmeyen zenginlik hülyalarının yarattığı hayal kırıklıklarını anlatan eser; dönem atmosferini sade ve samimi bir dille yansıtır.
 
 ### Tefrika Künyesi ve Bölüm Bilgileri
 

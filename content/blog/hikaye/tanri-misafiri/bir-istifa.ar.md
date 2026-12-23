@@ -6,6 +6,8 @@ date: 1339-08-30
 weight: 11
 ---
 
+![Dergide kullanılan resim](images/bir-istifa.svg)
+{caption="Kelebek, Sayı 21, R.N imzasıyla"}
 
 ( وقعه بر مكتبده جریان ایدر . هنوز عسکردن ترخیص ایدلمش بر معلمك ايلك درسی )
 

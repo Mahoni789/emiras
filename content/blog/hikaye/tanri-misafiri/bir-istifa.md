@@ -6,6 +6,9 @@ date: 1339-08-30
 weight: 11
 ---
 
+![Dergide kullanılan resim](images/bir-istifa.svg)
+{caption="Kelebek, Sayı 21, R.N imzasıyla"}
+
 (Vaka bir mektepte cereyan eder. Henüz askerden terhis edilmiş bir muallimin ilk dersi.)
 
 Muallim — (Sözüne devam ederek) Deminden beri verdiğim izahatı şu noktada hulasa edebiliriz:

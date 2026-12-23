@@ -21,6 +21,8 @@ Mangal başında, akşam kahvesini içerlerken sokak kapısı sıkı sıkı çal
 
 “Bu, bizim kiracının çalışı... Para getirmiş olacak,” dedi.
 
+![Kapıda](01.svg)
+
 Kaynanası dudaklarım büktü. Kiracının ayın yirmisinden evvel para getirdiğini rüyada görse hayra yormazdı.
 
 Müzeyyen, cumbanın kafesine abanmış, kapıyı çalanı seçmeye çalışıyordu:
@@ -127,6 +129,8 @@ Hacı Ali gibi hanedandan bir adamın evinde misafire kendi ekmeğini yedirecek 
 
 Hafız artık gündüzleri de okumaya başlamıştı. Kur’an’dan ilahiye, ilahiden gazele geçiyor, nihayet, “Kara gözlerin öldürür beni” sarkışına kadar varıyordu. Onu susturmak için bir tek çare vardı: Evdekilerden birinin bahçeye çıkması. O vakit hemen utanır, çehresi kızarırdı. Hasırın üstünde altları kirden kösele gibi sertleşmiş çorapları üstüne diz çöker, şaşı gözlerini önüne indirirdi.
 
+![Ziyaretçileri, misafirleri eksik olmuyordu](02.svg)
+
 Şimdi artık ziyaretçileri, misafirleri de eksik olmuyordu. Ara sıra onu görmeye kılıksız softalar geliyordu. Daha fenası Hacı Hafızın keskin nefesine varis olduğu da duyulmuştu. Her gün yakından, uzaktan birkaç hasta getirip nefes ettiriyorlardı.
 
 Evdeki itibarı hayli eksilmişti. Yatağı misafir odasından, hamam aralığına inmişti.
@@ -168,6 +172,8 @@ Filhakika bir zamandan beri mutfağı da hiç boş bırakmaya gelmiyordu. Hafız
 ## 5
 
 Hacı Ali Efendi bahçesiyle uğraşmayı çok severdi fakat bunun için cuma tatilinden başka günü yoktu. Bahçenin bir tarafında kendi eliyle bazı nadide salatalar yetiştirirdi. Bir cuma sabahı elinde süzgeçli kovasıyle oraya gidince hayret ve dehşetten donakaldı. Bahçenin o parçasından kasırga geçmiş gibiydi. Hemen Elif ablaya seslendi. Parmağıyla tahta perdenin yıkık bir yerini göstererek:`13`
+
+![Tanrı misafiri uyuyor](uykuda.svg)
 
 “Elif, buradan komşunun sığırları geçmiş; kör müydü gözün?” diye bağırmaya başladı.
 
@@ -258,6 +264,9 @@ Elif abla taşlıkta idare kandilinin önünde sökük dikiyordu. Hafıza karş�
 
 Elif abla ağır ağır bunları söylerken Hafız şaşı gözlerinin dik bir nazarıyla ona bakıyordu. Sonra hiç bir söz söylemeden birdenbire kadının boğazına atıldı. İkisi de yuvarlandılar. Elif neye uğradığını anlayamamıştı. Hafızı birdenbire çıldırmış, kendiní20` boğacak sandı ve bağırmak istedi. Fakat hayır... O, yonca tarlasına saldıran aç bir eşek iştihasıyle kadının yanaklarını, yüzünü kemiriyor, parmaklarıyla vücudunun etlerini koparıyordu. Fakat Elif güçlü kuvvetli bir kadındı. O da Hafızı yakalamıştı. İri elleriyle dere kıyısında çamaşır tokatlar gibi Hafızın yüzüne silleler indiriyor, traşlı başını şakır şakır öttürüyordu. Alt alta, üst üste bir zaman yerlerde yuvarlandılar. Taşlıktaki eşya birbirine girmiş, lambalar devrilip sönmüştü. Karanlıkta dakikadan dakikaya mücadelenin şiddeti artıyor, sille şakırtıları, “Hele gözü dönesice... Barsaklarını deşerim,” gibi tehditlere, “Hele benim mahallebi[^1] gerdanlım, börek yüzlüm... Bir yol bu fakire merhamet,” yolunda, âşıkane niyazlar karışıyordu. Hafızda cılız bedeninden umulmayacak kadar bir kuvvet vardı. Elif abla ise Hafızdan başka yüreğine ezintiler veren, takatini kesen bir gizli düşmanla da uğraşıyordu. Nihayet bûse sesleri sille şakırtılarına galebe etti. Elif ablanın kesik sesi karanlıkta yavaş yavaş büsbütün kesiliyordu: “Vay başıma gelen. Bu yaştan sonra bu da mı başıma geldi!”
 
+> [!NOTE] Muhallebi (ﻣﺤﻠّﺒﻰ)
+> i. (Ar. ḥalіb “süt”ten muḥallebі – maḥallebі) Türkçe’de türetilmiştir. Galatat sözlüklerinde Emir Muhallebî’nin İbn-i Mugîre için hekimlere hazırlattığı bir yemeğin adı olduğu kaydedilmektedir.
+
 ## 10
 
 “Vay efendim, ne tesadüf! Sizi Karacabey’de sanıyordum.”
@@ -290,6 +299,8 @@ Arka sokaktan dolaşarak bahçeye girdiler. Karanlık bahçeye yukarı odalardan
 
 Mahalle sabaha kadar heyecan ve telâş içinde yaşadı. Hafızı sedye içinde karakola götürürlerken mahallede söyleniyorlardı. Pencerelerden çatlak kocakarı seslerinin, “İlahi, tü; ne günlere kaldık! Tanrı misafirine bu iş edilir mi? ‘Hacı’ değil o, ‘acı’... Körolasıca papas,” gibi tekdirler, beddualar işitiliyordu. Hacı Ali Efendi Elif’i de bohçasıyle beraber sokağa çıkardıktan sonra kapısını kilitledi. Çekirge’ye döndü.`23`
 
+![Tanrı misafirini pencereden atıyor](pencerede.svg)
+
 ## 11
 
 Ertesi sabah erkenden kadınlar eve döndüler. Hacı Ali Efendi o sabah yatağından çıkmamakta inad etmiş, kadınlar üstüne gidip geldikçe, “Vallahi şimdi sizi de birer birer pencereden atarım,” diye tehdit etmişti.
@@ -310,4 +321,4 @@ Hafızı tedavi edilmek üzere eve getirdiklerini haber aldım. Ben yarın aless
 
 Salisen söylemeğe dilim varmıyor. Allah seni de beni de teneşir tahtalarına yatıraydı da bu iş başımıza gelmeyeydi fakat kazaya rızadan başka çare yok... Ey benim otuz beş senelik refika-i şefikam... Allah da, kul da senden razı olsun. Bir gün fenalığını görmedim fakat dün gece o vakadan sonra ağzımdan hiddetle bir lâf çıktı, “Bu herif bir daha evime girerse şart olsun,” demiştim. Softa evimize girdiği dakikadan itibaren sen benim mutallâkam sayılırsın. İnşallah arkamdan Bandırma’ya geldiğiniz zaman tecdid-i nikâh etmek lâzım gelecek. Bunca yıldan sonra bu işin başımıza gelmesine benim kadar senin de müteessif olacağın tabiidir. Fakat ya maazallah, ağzımdan daha ağır bir söz kaçsaydı. Bilfarz; ‘talâk-ı selase’ ile şart olsun demiş olsaydım.`25` Bu yaştan sonra bir de seni hülleciler eline mi teslim etmek lâzım gelecekti? Eminim ki benim evimi, barkımı yıkan o melûn bunu işittiği zaman da müteessir olmazdı. O patlıyasıca şaşı gözlerini yere dikip, ‘Hani, sanki beyhude para verip *hülleci* aramayın.. Velinimetime can kurban...’ demeye kadar varırdı. Gelelim bana göndereceğin eşyaya; bizim yeşil sandığın üst gözünde ilh. ilh.”
 
-[^1]: Muhallebi (ﻣﺤﻠّﺒﻰ) i. (Ar. ḥalіb “süt”ten muḥallebі – maḥallebі) Türkçe’de türetilmiştir. Galatat sözlüklerinde Emir Muhallebî’nin İbn-i Mugîre için hekimlere hazırlattığı bir yemeğin adı olduğu kaydedilmektedir.
+![Hacı Ali Efendinden mektup](son.svg)
